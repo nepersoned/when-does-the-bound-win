@@ -1,0 +1,52 @@
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+{'seed': 5, 'name': 'cfl_100x100_5', 'set': 'tgt', 'opt': 18036.379963742653, 'status': 'Optimal', 'sec': 18.7}
+{'seed': 3, 'name': 'cfl_100x100_3', 'set': 'tgt', 'opt': 16533.556744445385, 'status': 'Optimal', 'sec': 25.0}
+{'seed': 7, 'name': 'cfl_100x100_7', 'set': 'tgt', 'opt': 18199.698994615625, 'status': 'Optimal', 'sec': 23.2}
+{'seed': 6, 'name': 'cfl_100x100_6', 'set': 'cal', 'opt': 17472.904660266, 'status': 'Optimal', 'sec': 38.6}
+{'seed': 4, 'name': 'cfl_100x100_4', 'set': 'cal', 'opt': 19021.016273633555, 'status': 'Optimal', 'sec': 68.5}
+{'seed': 1, 'name': 'cfl_100x100_1', 'set': 'tgt', 'opt': 18771.777075182505, 'status': 'Optimal', 'sec': 75.8}
+{'seed': 8, 'name': 'cfl_100x100_8', 'set': 'cal', 'opt': 18078.64738510374, 'status': 'Optimal', 'sec': 29.6}
+{'seed': 9, 'name': 'cfl_100x100_9', 'set': 'tgt', 'opt': 17638.978173693817, 'status': 'Optimal', 'sec': 30.7}
+{'seed': 10, 'name': 'cfl_100x100_10', 'set': 'cal', 'opt': 18299.320430930988, 'status': 'Optimal', 'sec': 21.1}
+{'seed': 0, 'name': 'cfl_100x100_0', 'set': 'cal', 'opt': 18676.643254997718, 'status': 'Optimal', 'sec': 99.1}
+{'seed': 12, 'name': 'cfl_100x100_12', 'set': 'cal', 'opt': 17503.646459200274, 'status': 'Optimal', 'sec': 24.1}
+{'seed': 11, 'name': 'cfl_100x100_11', 'set': 'tgt', 'opt': 17681.747956639625, 'status': 'Optimal', 'sec': 30.1}
+{'seed': 17, 'name': 'cfl_100x100_17', 'set': 'tgt', 'opt': 17134.923940875324, 'status': 'Optimal', 'sec': 22.3}
+{'seed': 16, 'name': 'cfl_100x100_16', 'set': 'cal', 'opt': 17645.531837591192, 'status': 'Optimal', 'sec': 34.0}
+{'seed': 14, 'name': 'cfl_100x100_14', 'set': 'cal', 'opt': 17916.660345856115, 'status': 'Optimal', 'sec': 56.8}
+{'seed': 15, 'name': 'cfl_100x100_15', 'set': 'tgt', 'opt': 18183.683495256206, 'status': 'Optimal', 'sec': 56.4}
+{'seed': 13, 'name': 'cfl_100x100_13', 'set': 'tgt', 'opt': 17086.031649763256, 'status': 'Optimal', 'sec': 75.1}
+{'seed': 20, 'name': 'cfl_100x100_20', 'set': 'cal', 'opt': 18442.188647948715, 'status': 'Optimal', 'sec': 22.9}
+{'seed': 19, 'name': 'cfl_100x100_19', 'set': 'tgt', 'opt': 18078.38822205619, 'status': 'Optimal', 'sec': 44.2}
+{'seed': 18, 'name': 'cfl_100x100_18', 'set': 'cal', 'opt': 17603.337233466624, 'status': 'Optimal', 'sec': 55.6}
+{'seed': 22, 'name': 'cfl_100x100_22', 'set': 'cal', 'opt': 17454.44056378739, 'status': 'Optimal', 'sec': 22.5}
+{'seed': 23, 'name': 'cfl_100x100_23', 'set': 'tgt', 'opt': 17704.60005445262, 'status': 'Optimal', 'sec': 22.9}
+{'seed': 24, 'name': 'cfl_100x100_24', 'set': 'cal', 'opt': 17325.87617357531, 'status': 'Optimal', 'sec': 31.4}
+{'seed': 26, 'name': 'cfl_100x100_26', 'set': 'cal', 'opt': 17721.755247578127, 'status': 'Optimal', 'sec': 27.0}
+{'seed': 29, 'name': 'cfl_100x100_29', 'set': 'tgt', 'opt': 17065.635321542883, 'status': 'Optimal', 'sec': 24.9}
+{'seed': 21, 'name': 'cfl_100x100_21', 'set': 'tgt', 'opt': 18304.31596818033, 'status': 'Optimal', 'sec': 87.4}
+{'seed': 25, 'name': 'cfl_100x100_25', 'set': 'tgt', 'opt': 18475.9916115521, 'status': 'Optimal', 'sec': 78.0}
+{'seed': 27, 'name': 'cfl_100x100_27', 'set': 'tgt', 'opt': 19396.314170851558, 'status': 'Optimal', 'sec': 72.7}
+{'seed': 28, 'name': 'cfl_100x100_28', 'set': 'cal', 'opt': 17375.368272535256, 'status': 'Optimal', 'sec': 70.0}
+{'seed': 30, 'name': 'cfl_100x100_30', 'set': 'cal', 'opt': 17460.105364468367, 'status': 'Optimal', 'sec': 45.6}
+{'seed': 32, 'name': 'cfl_100x100_32', 'set': 'cal', 'opt': 17543.137596235356, 'status': 'Optimal', 'sec': 32.2}
+{'seed': 35, 'name': 'cfl_100x100_35', 'set': 'tgt', 'opt': 17114.905391775257, 'status': 'Optimal', 'sec': 24.4}
+{'seed': 36, 'name': 'cfl_100x100_36', 'set': 'cal', 'opt': 18525.19744025372, 'status': 'Optimal', 'sec': 33.7}
+{'seed': 37, 'name': 'cfl_100x100_37', 'set': 'tgt', 'opt': 16901.165563141996, 'status': 'Optimal', 'sec': 26.1}
+{'seed': 34, 'name': 'cfl_100x100_34', 'set': 'cal', 'opt': 17713.626644077678, 'status': 'Optimal', 'sec': 67.3}
+{'seed': 38, 'name': 'cfl_100x100_38', 'set': 'cal', 'opt': 16388.24087661074, 'status': 'Optimal', 'sec': 23.3}
+{'seed': 33, 'name': 'cfl_100x100_33', 'set': 'tgt', 'opt': 17218.921757815075, 'status': 'Optimal', 'sec': 88.8}
+{'seed': 39, 'name': 'cfl_100x100_39', 'set': 'tgt', 'opt': 18152.723212245877, 'status': 'Optimal', 'sec': 24.3}
+{'seed': 31, 'name': 'cfl_100x100_31', 'set': 'tgt', 'opt': 19776.283438630566, 'status': 'Optimal', 'sec': 147.0}
+{'seed': 2, 'name': 'cfl_100x100_2', 'set': 'cal', 'opt': 18485.17317788082, 'status': 'Optimal', 'sec': 458.8}

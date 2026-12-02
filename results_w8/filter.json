@@ -1,0 +1,362 @@
+{
+"dmu21": {
+"lb": 4380.0,
+"ub": 4890.0,
+"status": "FEASIBLE"
+},
+"dmu22": {
+"lb": 4712.0,
+"ub": 5094.0,
+"status": "FEASIBLE"
+},
+"dmu23": {
+"lb": 4524.0,
+"ub": 4778.0,
+"status": "FEASIBLE"
+},
+"dmu24": {
+"lb": 4648.0,
+"ub": 4958.0,
+"status": "FEASIBLE"
+},
+"dmu25": {
+"lb": 4164.0,
+"ub": 4314.0,
+"status": "FEASIBLE"
+},
+"dmu26": {
+"lb": 4647.0,
+"ub": 5370.0,
+"status": "FEASIBLE"
+},
+"dmu27": {
+"lb": 4848.0,
+"ub": 5468.0,
+"status": "FEASIBLE"
+},
+"dmu28": {
+"lb": 4692.0,
+"ub": 5414.0,
+"status": "FEASIBLE"
+},
+"dmu29": {
+"lb": 4691.0,
+"ub": 5232.0,
+"status": "FEASIBLE"
+},
+"dmu30": {
+"lb": 4732.0,
+"ub": 5548.0,
+"status": "FEASIBLE"
+},
+"dmu31": {
+"lb": 5640.0,
+"ub": 6122.0,
+"status": "FEASIBLE"
+},
+"dmu32": {
+"lb": 5927.0,
+"ub": 5927.0,
+"status": "OPTIMAL"
+},
+"dmu33": {
+"lb": 5728.0,
+"ub": 5829.0,
+"status": "FEASIBLE"
+},
+"dmu34": {
+"lb": 5385.0,
+"ub": 5820.0,
+"status": "FEASIBLE"
+},
+"dmu35": {
+"lb": 5635.0,
+"ub": 5972.0,
+"status": "FEASIBLE"
+},
+"dmu36": {
+"lb": 5621.0,
+"ub": 6499.0,
+"status": "FEASIBLE"
+},
+"dmu37": {
+"lb": 5851.0,
+"ub": 6567.0,
+"status": "FEASIBLE"
+},
+"dmu38": {
+"lb": 5713.0,
+"ub": 6541.0,
+"status": "FEASIBLE"
+},
+"dmu39": {
+"lb": 5747.0,
+"ub": 6486.0,
+"status": "FEASIBLE"
+},
+"dmu40": {
+"lb": 5577.0,
+"ub": 6485.0,
+"status": "FEASIBLE"
+},
+"orb04": {
+"lb": 1005.0,
+"ub": 1005.0,
+"status": "OPTIMAL"
+},
+"orb05": {
+"lb": 887.0,
+"ub": 887.0,
+"status": "OPTIMAL"
+},
+"orb06": {
+"lb": 991.0,
+"ub": 1021.0,
+"status": "FEASIBLE"
+},
+"orb07": {
+"lb": 397.0,
+"ub": 397.0,
+"status": "OPTIMAL"
+},
+"orb08": {
+"lb": 899.0,
+"ub": 899.0,
+"status": "OPTIMAL"
+},
+"orb09": {
+"lb": 934.0,
+"ub": 934.0,
+"status": "OPTIMAL"
+},
+"orb10": {
+"lb": 944.0,
+"ub": 944.0,
+"status": "OPTIMAL"
+},
+"swv01": {
+"lb": 1395.0,
+"ub": 1495.0,
+"status": "FEASIBLE"
+},
+"swv02": {
+"lb": 1475.0,
+"ub": 1543.0,
+"status": "FEASIBLE"
+},
+"swv03": {
+"lb": 1362.0,
+"ub": 1492.0,
+"status": "FEASIBLE"
+},
+"swv04": {
+"lb": 1421.0,
+"ub": 1538.0,
+"status": "FEASIBLE"
+},
+"swv05": {
+"lb": 1414.0,
+"ub": 1531.0,
+"status": "FEASIBLE"
+},
+"swv11": {
+"lb": 2983.0,
+"ub": 3548.0,
+"status": "FEASIBLE"
+},
+"swv13": {
+"lb": 3104.0,
+"ub": 3740.0,
+"status": "FEASIBLE"
+},
+"swv14": {
+"lb": 2968.0,
+"ub": 3410.0,
+"status": "FEASIBLE"
+},
+"swv15": {
+"lb": 2885.0,
+"ub": 3650.0,
+"status": "FEASIBLE"
+},
+"swv16": {
+"lb": 2924.0,
+"ub": 2924.0,
+"status": "OPTIMAL"
+},
+"swv17": {
+"lb": 2794.0,
+"ub": 2794.0,
+"status": "OPTIMAL"
+},
+"swv18": {
+"lb": 2852.0,
+"ub": 2852.0,
+"status": "OPTIMAL"
+},
+"swv19": {
+"lb": 2843.0,
+"ub": 2862.0,
+"status": "FEASIBLE"
+},
+"swv20": {
+"lb": 2823.0,
+"ub": 2823.0,
+"status": "OPTIMAL"
+},
+"ta51": {
+"lb": 2760.0,
+"ub": 3306.0,
+"status": "FEASIBLE"
+},
+"ta52": {
+"lb": 2756.0,
+"ub": 3181.0,
+"status": "FEASIBLE"
+},
+"ta53": {
+"lb": 2717.0,
+"ub": 2920.0,
+"status": "FEASIBLE"
+},
+"ta54": {
+"lb": 2839.0,
+"ub": 3089.0,
+"status": "FEASIBLE"
+},
+"ta55": {
+"lb": 2679.0,
+"ub": 3001.0,
+"status": "FEASIBLE"
+},
+"ta56": {
+"lb": 2781.0,
+"ub": 2996.0,
+"status": "FEASIBLE"
+},
+"ta57": {
+"lb": 2943.0,
+"ub": 3146.0,
+"status": "FEASIBLE"
+},
+"ta58": {
+"lb": 2885.0,
+"ub": 3204.0,
+"status": "FEASIBLE"
+},
+"ta59": {
+"lb": 2655.0,
+"ub": 2981.0,
+"status": "FEASIBLE"
+},
+"ta60": {
+"lb": 2723.0,
+"ub": 3007.0,
+"status": "FEASIBLE"
+},
+"ta61": {
+"lb": 2868.0,
+"ub": 3237.0,
+"status": "FEASIBLE"
+},
+"ta62": {
+"lb": 2869.0,
+"ub": 3356.0,
+"status": "FEASIBLE"
+},
+"ta63": {
+"lb": 2755.0,
+"ub": 2999.0,
+"status": "FEASIBLE"
+},
+"ta64": {
+"lb": 2702.0,
+"ub": 3070.0,
+"status": "FEASIBLE"
+},
+"ta65": {
+"lb": 2725.0,
+"ub": 3233.0,
+"status": "FEASIBLE"
+},
+"ta66": {
+"lb": 2845.0,
+"ub": 3169.0,
+"status": "FEASIBLE"
+},
+"ta67": {
+"lb": 2812.0,
+"ub": 3179.0,
+"status": "FEASIBLE"
+},
+"ta68": {
+"lb": 2784.0,
+"ub": 3083.0,
+"status": "FEASIBLE"
+},
+"ta69": {
+"lb": 3071.0,
+"ub": 3453.0,
+"status": "FEASIBLE"
+},
+"ta70": {
+"lb": 2995.0,
+"ub": 3401.0,
+"status": "FEASIBLE"
+},
+"ta71": {
+"lb": 5464.0,
+"ub": 5949.0,
+"status": "FEASIBLE"
+},
+"ta72": {
+"lb": 5181.0,
+"ub": 5553.0,
+"status": "FEASIBLE"
+},
+"ta73": {
+"lb": 5568.0,
+"ub": 6026.0,
+"status": "FEASIBLE"
+},
+"ta74": {
+"lb": 5339.0,
+"ub": 5663.0,
+"status": "FEASIBLE"
+},
+"ta75": {
+"lb": 5392.0,
+"ub": 6018.0,
+"status": "FEASIBLE"
+},
+"ta76": {
+"lb": 5342.0,
+"ub": 5811.0,
+"status": "FEASIBLE"
+},
+"ta77": {
+"lb": 5436.0,
+"ub": 5853.0,
+"status": "FEASIBLE"
+},
+"ta78": {
+"lb": 5394.0,
+"ub": 5731.0,
+"status": "FEASIBLE"
+},
+"ta79": {
+"lb": 5358.0,
+"ub": 5666.0,
+"status": "FEASIBLE"
+},
+"ta80": {
+"lb": 5183.0,
+"ub": 5530.0,
+"status": "FEASIBLE"
+},
+"yn1": {
+"lb": 765.0,
+"ub": 921.0,
+"status": "FEASIBLE"
+}
+}

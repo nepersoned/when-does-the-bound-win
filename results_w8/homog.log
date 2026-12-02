@@ -1,0 +1,73 @@
+  TSP cell ('cal', '2opt/hk'): n 13, rho 0.29, H-ratio 3.9, best c 0.21
+  TSP cell ('cal', '2opt/weak'): n 13, rho 3.15, H-ratio 2.9, best c 0.70
+  TSP cell ('cal', 'ils/hk'): n 12, rho 1.58, H-ratio 7.6, best c 0.29
+  TSP cell ('tgt', '2opt/hk'): n 12, rho 0.41, H-ratio 3.3, best c 0.24
+  TSP cell ('tgt', '2opt/weak'): n 12, rho 4.07, H-ratio 1.9, best c 0.80
+  TSP cell ('tgt', 'ils/hk'): n 12, rho 1.37, H-ratio 4.1, best c 0.44
+TSP: 9 pairs, calibration H-ratios [2.9, 3.9, 7.6] -> heterogeneous; Spearman rho 0.58, gamma 0.77
+  hard JSP cell ('cal', 'cpsat/strong'): n 16, rho 0.67, H-ratio 3.6, best c 0.24
+  hard JSP cell ('cal', 'ls/cpsat10'): n 16, rho 0.18, H-ratio 2.1, best c 0.19
+  hard JSP cell ('cal', 'ls/strong'): n 16, rho 0.33, H-ratio 1.9, best c 0.32
+  hard JSP cell ('cal', 'ls/weak'): n 16, rho 0.66, H-ratio 2.7, best c 0.50
+  hard JSP cell ('tgt', 'cpsat/strong'): n 16, rho 0.63, H-ratio 5.3, best c 0.28
+  hard JSP cell ('tgt', 'ls/cpsat10'): n 16, rho 0.19, H-ratio 1.8, best c 0.09
+  hard JSP cell ('tgt', 'ls/strong'): n 16, rho 0.33, H-ratio 2.8, best c 0.34
+  hard JSP cell ('tgt', 'ls/weak'): n 16, rho 0.92, H-ratio 2.8, best c 0.61
+hard JSP: 16 pairs, calibration H-ratios [2.7, 1.9, 2.1, 3.6] -> heterogeneous; Spearman rho 0.34, gamma 0.26
+  GAP, HiGHS runs cell ('cal', 'T1/dual30'): n 40, rho 0.47, H-ratio 2.0, best c 0.28
+  GAP, HiGHS runs cell ('cal', 'T1/dual5'): n 40, rho 0.49, H-ratio 1.9, best c 0.37
+  GAP, HiGHS runs cell ('cal', 'T1/lp'): n 40, rho 1.28, H-ratio 1.3, best c 0.56
+  GAP, HiGHS runs cell ('cal', 'T5/dual30'): n 40, rho 1.32, H-ratio 2.3, best c 0.57
+  GAP, HiGHS runs cell ('cal', 'T5/dual5'): n 40, rho 1.63, H-ratio 2.1, best c 0.61
+  GAP, HiGHS runs cell ('cal', 'T5/lp'): n 40, rho 4.11, H-ratio 2.1, best c 0.79
+  GAP, HiGHS runs cell ('tgt', 'T1/dual30'): n 40, rho 0.42, H-ratio 1.8, best c 0.28
+  GAP, HiGHS runs cell ('tgt', 'T1/dual5'): n 40, rho 0.46, H-ratio 1.7, best c 0.28
+  GAP, HiGHS runs cell ('tgt', 'T1/lp'): n 40, rho 1.26, H-ratio 1.5, best c 0.54
+  GAP, HiGHS runs cell ('tgt', 'T5/dual30'): n 40, rho 1.28, H-ratio 2.0, best c 0.49
+  GAP, HiGHS runs cell ('tgt', 'T5/dual5'): n 40, rho 1.42, H-ratio 2.1, best c 0.52
+  GAP, HiGHS runs cell ('tgt', 'T5/lp'): n 40, rho 3.77, H-ratio 2.2, best c 0.76
+GAP, HiGHS runs: 36 pairs, calibration H-ratios [1.3, 1.9, 2.0, 2.1, 2.1, 2.3] -> mixed; Spearman rho 0.87, gamma 0.81
+  MIPLIB cell ('cal', 'T1/dual30'): n 23, rho 0.09, H-ratio 67.1, best c 0.04
+  MIPLIB cell ('cal', 'T1/dual5'): n 23, rho 0.10, H-ratio 28.2, best c 0.04
+  MIPLIB cell ('cal', 'T1/lp'): n 23, rho 0.41, H-ratio 15.5, best c 0.14
+  MIPLIB cell ('cal', 'T5/dual30'): n 28, rho 1.17, H-ratio 35.4, best c 0.16
+  MIPLIB cell ('cal', 'T5/dual5'): n 28, rho 1.39, H-ratio 31.3, best c 0.27
+  MIPLIB cell ('cal', 'T5/lp'): n 28, rho 1.65, H-ratio 151.4, best c 0.31
+  MIPLIB cell ('tgt', 'T1/dual30'): n 23, rho 0.12, H-ratio 41.0, best c 0.04
+  MIPLIB cell ('tgt', 'T1/dual5'): n 23, rho 0.17, H-ratio 16.7, best c 0.07
+  MIPLIB cell ('tgt', 'T1/lp'): n 23, rho 1.22, H-ratio 11.6, best c 0.47
+  MIPLIB cell ('tgt', 'T5/dual30'): n 29, rho 0.33, H-ratio 16.8, best c 0.11
+  MIPLIB cell ('tgt', 'T5/dual5'): n 29, rho 0.68, H-ratio 23.6, best c 0.21
+  MIPLIB cell ('tgt', 'T5/lp'): n 29, rho 1.67, H-ratio 33.3, best c 0.55
+MIPLIB: 36 pairs, calibration H-ratios [15.5, 28.2, 67.1, 151.4, 31.3, 35.4] -> heterogeneous; Spearman rho 0.37, gamma 0.66
+
+            name        status  spearman  spearman_gamma  pairs
+            TSP heterogeneous  0.583333        0.766667      9
+       hard JSP heterogeneous  0.335294        0.255882     16
+GAP, HiGHS runs         mixed  0.865564        0.806487     36
+         MIPLIB heterogeneous  0.374533        0.662933     36
+H1 -> FAILED (mixed sets are not scored)
+H3 MIPLIB per-instance best c vs rho/(1+rho): Spearman 0.947 (>= 0.7), median |diff| 0.004 over 309 -> HELD
+[descr] Prop. 1 split-half on MIPLIB: agreement 0.955 on 309 task-bound pairs; base rate 'bound beats min' 0.553
+
+             set         cell       H  homog verdict  guide  pick
+            TSP      2opt/hk   3.868  False  better  0.070 0.200
+            TSP    2opt/weak   2.923  False  better  0.226 0.321
+            TSP       ils/hk   7.586  False   worse  0.260 0.225
+       hard JSP cpsat/strong   3.636  False   worse  0.438 0.398
+       hard JSP   ls/cpsat10   2.128  False  better  0.103 0.154
+       hard JSP    ls/strong   1.868   True  better  0.145 0.233
+       hard JSP      ls/weak   2.708  False   worse  0.255 0.233
+GAP, HiGHS runs    T1/dual30   1.988   True  better  0.061 0.226
+GAP, HiGHS runs     T1/dual5   1.935   True  better  0.065 0.219
+GAP, HiGHS runs        T1/lp   1.348   True  better  0.085 0.097
+GAP, HiGHS runs    T5/dual30   2.300  False  better  0.121 0.124
+GAP, HiGHS runs     T5/dual5   2.126  False   worse  0.157 0.124
+GAP, HiGHS runs        T5/lp   2.133  False  better  0.195 0.298
+         MIPLIB    T1/dual30  67.079  False    tied  0.069 0.069
+         MIPLIB     T1/dual5  28.218  False  better  0.093 0.099
+         MIPLIB        T1/lp  15.535  False   worse  0.320 0.289
+         MIPLIB    T5/dual30  35.444  False  better  0.214 0.259
+         MIPLIB     T5/dual5  31.299  False   worse  0.422 0.360
+         MIPLIB        T5/lp 151.410  False   worse  0.614 0.405
+H2 guide better-than-pick share: homogeneous 1.00 (4 cells) vs heterogeneous 0.47 (15 cells) -> HELD

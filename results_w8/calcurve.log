@@ -1,0 +1,48 @@
+JSP small / weak                 ncal  5 n  51 | guide 0.268 best 0.249 oracle 0.172 | paired indist., median worse
+JSP small / weak                 ncal 10 n  51 | guide 0.207 best 0.249 oracle 0.167 | paired indist., median better
+JSP small / weak                 ncal 15 n  51 | guide 0.205 best 0.248 oracle 0.165 | paired indist., median better
+JSP small / strong               ncal  5 n  51 | guide 0.128 best 0.142 oracle 0.070 | paired indist., median better
+JSP small / strong               ncal 10 n  51 | guide 0.118 best 0.130 oracle 0.069 | paired indist., median better
+JSP small / strong               ncal 15 n  51 | guide 0.107 best 0.130 oracle 0.071 | paired indist., median better
+JSP small / cpsat10              ncal  5 n  51 | guide 0.000 best 0.000 oracle 0.000 | paired tie0, median tie0
+JSP small / cpsat10              ncal 10 n  51 | guide 0.000 best 0.000 oracle 0.000 | paired tie0, median tie0
+JSP small / cpsat10              ncal 15 n  51 | guide 0.000 best 0.000 oracle 0.000 | paired tie0, median tie0
+RCPSP small / weak               ncal  5 n 161 | guide 0.350 best 0.300 oracle 0.300 | paired worse, median worse
+RCPSP small / weak               ncal 10 n 161 | guide 0.350 best 0.300 oracle 0.300 | paired worse, median worse
+RCPSP small / weak               ncal 15 n 161 | guide 0.350 best 0.303 oracle 0.300 | paired worse, median worse
+RCPSP small / strong             ncal  5 n 161 | guide 0.340 best 0.315 oracle 0.300 | paired indist., median worse
+RCPSP small / strong             ncal 10 n 161 | guide 0.341 best 0.317 oracle 0.300 | paired indist., median worse
+RCPSP small / strong             ncal 15 n 161 | guide 0.338 best 0.315 oracle 0.300 | paired indist., median worse
+RCPSP small / cpsat10            ncal  5 n 161 | guide 0.000 best 0.000 oracle 0.000 | paired tie0, median tie0
+RCPSP small / cpsat10            ncal 10 n 161 | guide 0.000 best 0.000 oracle 0.000 | paired tie0, median tie0
+RCPSP small / cpsat10            ncal 15 n 161 | guide 0.000 best 0.000 oracle 0.000 | paired tie0, median tie0
+JSP hard ILS / weak              ncal  5 n  32 | guide 0.259 best 0.233 oracle 0.181 | paired indist., median worse
+JSP hard ILS / weak              ncal 10 n  32 | guide 0.254 best 0.230 oracle 0.180 | paired indist., median worse
+JSP hard ILS / weak              ncal 15 n  32 | guide 0.259 best 0.233 oracle 0.164 | paired indist., median worse
+JSP hard ILS / strong            ncal  5 n  32 | guide 0.145 best 0.233 oracle 0.094 | paired indist., median better
+JSP hard ILS / strong            ncal 10 n  32 | guide 0.128 best 0.242 oracle 0.094 | paired indist., median better
+JSP hard ILS / strong            ncal 15 n  32 | guide 0.126 best 0.252 oracle 0.084 | paired indist., median better
+JSP hard ILS / cpsat10           ncal  5 n  32 | guide 0.101 best 0.133 oracle 0.066 | paired indist., median better
+JSP hard ILS / cpsat10           ncal 10 n  32 | guide 0.104 best 0.143 oracle 0.064 | paired indist., median better
+JSP hard ILS / cpsat10           ncal 15 n  32 | guide 0.100 best 0.154 oracle 0.056 | paired indist., median better
+JSP hard CP-SAT runs / strong    ncal  5 n  32 | guide 0.438 best 0.398 oracle 0.250 | paired indist., median worse
+JSP hard CP-SAT runs / strong    ncal 10 n  32 | guide 0.412 best 0.390 oracle 0.248 | paired indist., median worse
+JSP hard CP-SAT runs / strong    ncal 15 n  32 | guide 0.440 best 0.342 oracle 0.241 | paired indist., median worse
+TSP 2opt large / weak            ncal  5 n  25 | guide 0.213 best 0.321 oracle 0.170 | paired indist., median better
+TSP 2opt large / weak            ncal 10 n  25 | guide 0.218 best 0.297 oracle 0.162 | paired indist., median better
+TSP 2opt large / weak            ncal 15 n  25 | guide 0.210 best 0.312 oracle 0.157 | paired indist., median better
+TSP 2opt large / hk              ncal  5 n  25 | guide 0.070 best 0.200 oracle 0.054 | paired indist., median better
+TSP 2opt large / hk              ncal 10 n  25 | guide 0.068 best 0.188 oracle 0.050 | paired better, median better
+TSP 2opt large / hk              ncal 15 n  25 | guide 0.071 best 0.200 oracle 0.054 | paired better, median better
+TSP ils large / hk               ncal  5 n  24 | guide 0.264 best 0.223 oracle 0.160 | paired indist., median worse
+TSP ils large / hk               ncal 10 n  24 | guide 0.230 best 0.224 oracle 0.157 | paired indist., median worse
+TSP ils large / hk               ncal 15 n  24 | guide 0.228 best 0.223 oracle 0.134 | paired indist., median worse
+GAP large / lp                   ncal  5 n  25 | guide 0.035 best 0.139 oracle 0.024 | paired better, median better
+GAP large / lp                   ncal 10 n  25 | guide 0.033 best 0.141 oracle 0.023 | paired better, median better
+GAP large / lp                   ncal 15 n  25 | guide 0.037 best 0.146 oracle 0.023 | paired better, median better
+GAP large / dual10               ncal  5 n  25 | guide 0.000 best 0.000 oracle 0.000 | paired tie0, median tie0
+GAP large / dual10               ncal 10 n  25 | guide 0.000 best 0.000 oracle 0.000 | paired tie0, median tie0
+GAP large / dual10               ncal 15 n  25 | guide 0.000 best 0.000 oracle 0.000 | paired tie0, median tie0
+ncal 5: 15 pairs, paired {'indist.': 10, 'tie0': 3, 'worse': 1, 'better': 1}, median guide-best +0.000, guide-oracle +0.043
+ncal 10: 15 pairs, paired {'indist.': 9, 'tie0': 3, 'better': 2, 'worse': 1}, median guide-best +0.000, guide-oracle +0.040
+ncal 15: 15 pairs, paired {'indist.': 9, 'tie0': 3, 'better': 2, 'worse': 1}, median guide-best +0.000, guide-oracle +0.040

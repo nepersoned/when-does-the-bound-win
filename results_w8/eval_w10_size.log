@@ -1,0 +1,12 @@
+ILS: n=32, bound 0.242, E5 0.353, min 0.746
+  n_cal= 1: c 0.25, blend err 0.155 (10-90%: 0.105-0.252), gain vs E5 +0.176, gain vs bound +0.099, share of draws beating E5 1.00
+  n_cal= 3: c 0.28, blend err 0.145 (10-90%: 0.104-0.245), gain vs E5 +0.183, gain vs bound +0.117, share of draws beating E5 1.00
+  n_cal= 6: c 0.30, blend err 0.133 (10-90%: 0.110-0.243), gain vs E5 +0.196, gain vs bound +0.123, share of draws beating E5 1.00
+  n_cal=12: c 0.32, blend err 0.128 (10-90%: 0.104-0.201), gain vs E5 +0.200, gain vs bound +0.119, share of draws beating E5 0.99
+  n_cal=31: c 0.34, blend err 0.093 (10-90%: 0.093-0.093), gain vs E5 +0.197, gain vs bound +0.163, share of draws beating E5 1.00
+CP-SAT: n=32, bound 0.610, E5 0.388, min 0.984
+  n_cal= 1: c 0.44, blend err 0.480 (10-90%: 0.310-0.617), gain vs E5 -0.093, gain vs bound +0.146, share of draws beating E5 0.26
+  n_cal= 3: c 0.30, blend err 0.465 (10-90%: 0.339-0.748), gain vs E5 -0.123, gain vs bound +0.179, share of draws beating E5 0.22
+  n_cal= 6: c 0.36, blend err 0.429 (10-90%: 0.300-0.596), gain vs E5 -0.022, gain vs bound +0.292, share of draws beating E5 0.42
+  n_cal=12: c 0.28, blend err 0.423 (10-90%: 0.290-0.599), gain vs E5 -0.013, gain vs bound +0.301, share of draws beating E5 0.44
+  n_cal=31: c 0.24, blend err 0.256 (10-90%: 0.256-0.256), gain vs E5 +0.038, gain vs bound +0.372, share of draws beating E5 1.00

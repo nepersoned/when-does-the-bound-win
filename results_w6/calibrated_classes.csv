@@ -1,0 +1,7 @@
+cls,bound,c_cal_median,bound only,E5,E8,calibrated c,calibrated pick,oracle c per task
+jsp,weak,0.42,0.495,0.253,0.345,0.219,0.257,0.015
+jsp,strong,0.155,0.13,0.289,0.345,0.118,0.154,0.007
+rcpsp,weak,0.91,3.5,1.166,0.31,0.35,0.31,0.003
+rcpsp,strong,0.88,3.0,1.06,0.31,0.345,0.31,0.005
+weise,weak,0.535,1.691,0.72,0.537,1.683,1.927,0.017
+weise,strong,0.215,0.726,0.497,0.537,1.058,1.11,0.01

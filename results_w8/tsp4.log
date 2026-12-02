@@ -1,0 +1,22 @@
+cell ('cal', '2opt/hk'): n 13, rho 0.29, gamma 0.141, gamma*min 0.485, c 0.21
+cell ('cal', '2opt/weak'): n 13, rho 3.15, gamma 1.804, gamma*min 0.485, c 0.70
+cell ('cal', 'ils/hk'): n 12, rho 1.58, gamma 0.356, gamma*min 0.453, c 0.29
+cell ('cal', 'ils/weak'): n 12, rho 9.62, gamma 4.568, gamma*min 0.453, c 0.90
+cell ('tgt', '2opt/hk'): n 12, rho 0.41, gamma 0.215, gamma*min 0.540, c 0.24
+cell ('tgt', '2opt/weak'): n 12, rho 4.07, gamma 2.019, gamma*min 0.540, c 0.80
+cell ('tgt', 'ils/hk'): n 12, rho 1.37, gamma 0.544, gamma*min 0.460, c 0.44
+cell ('tgt', 'ils/weak'): n 12, rho 12.23, gamma 5.675, gamma*min 0.460, c 0.89
+      cal       tgt  rho_mm  gamma_mm  regret
+2opt/weak   2opt/hk   2.034     2.128   0.276
+2opt/weak  ils/weak   1.357     1.146   0.962
+2opt/weak    ils/hk   0.834     1.199   0.130
+  2opt/hk 2opt/weak   2.648     2.664   1.344
+  2opt/hk  ils/weak   3.749     3.698   4.036
+  2opt/hk    ils/hk   1.557     1.353   0.207
+ ils/weak 2opt/weak   0.860     0.817   0.165
+ ils/weak   2opt/hk   3.150     3.057   0.419
+ ils/weak    ils/hk   1.951     2.128   0.302
+   ils/hk 2opt/weak   0.949     1.735   1.133
+   ils/hk   2opt/hk   1.341     0.505   0.019
+   ils/hk  ils/weak   2.050     2.769   3.534
+T1 different-type 12 pairs: rho 0.685 vs gamma 0.762; difference -0.077 [-0.410, +0.311] -> FAILED

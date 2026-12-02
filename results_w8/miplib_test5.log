@@ -1,0 +1,70 @@
+instances 60 dropped instance/run types: 17 [('air05', 'T1', 0), ('b1c1s1', 'T1', 3), ('comp21-2idx', 'T1', 0), ('cost266-UUE', 'T1', 0), ('decomp2', 'T1', 11), ('glass4', 'T1', 3), ('neos-1582420', 'T1', 0), ('neos-3046615-murg', 'T1', 10), ('neos-3083819-nubu', 'T1', 4), ('neos-3381206-awhea', 'T1', 0), ('neos-3381206-awhea', 'T5', 'H=0'), ('nu25-pr12', 'T5', 'H=0')]
+cell ('cal', 'dual30', 'T1'): n 23, rho 0.09, gamma 0.064 (exact 0.09), gamma*_min 0.750, best c 0.04 (err 0.040) | bound 0.064 min 0.750 E5 0.393 E8 0.655
+cell ('cal', 'dual30', 'T5'): n 28, rho 1.17, gamma 0.288 (exact 0.11), gamma*_min 0.605, best c 0.16 (err 0.148) | bound 0.288 min 0.605 E5 0.346 E8 0.341
+cell ('cal', 'dual5', 'T1'): n 23, rho 0.10, gamma 0.092 (exact 0.09), gamma*_min 0.750, best c 0.04 (err 0.048) | bound 0.092 min 0.750 E5 0.393 E8 0.646
+cell ('cal', 'dual5', 'T5'): n 28, rho 1.39, gamma 0.484 (exact 0.11), gamma*_min 0.534, best c 0.27 (err 0.258) | bound 0.484 min 0.534 E5 0.359 E8 0.343
+cell ('cal', 'lp', 'T1'): n 23, rho 0.41, gamma 0.321 (exact 0.04), gamma*_min 0.750, best c 0.14 (err 0.140) | bound 0.321 min 0.750 E5 0.328 E8 0.646
+cell ('cal', 'lp', 'T5'): n 28, rho 1.65, gamma 0.522 (exact 0.07), gamma*_min 0.534, best c 0.31 (err 0.260) | bound 0.522 min 0.534 E5 0.462 E8 0.346
+cell ('tgt', 'dual30', 'T1'): n 23, rho 0.12, gamma 0.069 (exact 0.04), gamma*_min 0.625, best c 0.04 (err 0.036) | bound 0.069 min 0.625 E5 0.313 E8 0.468
+cell ('tgt', 'dual30', 'T5'): n 29, rho 0.33, gamma 0.174 (exact 0.03), gamma*_min 0.604, best c 0.11 (err 0.106) | bound 0.174 min 0.604 E5 0.277 E8 0.414
+cell ('tgt', 'dual5', 'T1'): n 23, rho 0.17, gamma 0.104 (exact 0.00), gamma*_min 0.625, best c 0.07 (err 0.055) | bound 0.104 min 0.625 E5 0.294 E8 0.476
+cell ('tgt', 'dual5', 'T5'): n 29, rho 0.68, gamma 0.410 (exact 0.00), gamma*_min 0.604, best c 0.21 (err 0.197) | bound 0.410 min 0.604 E5 0.439 E8 0.414
+cell ('tgt', 'lp', 'T1'): n 23, rho 1.22, gamma 0.564 (exact 0.00), gamma*_min 0.625, best c 0.47 (err 0.199) | bound 0.564 min 0.625 E5 0.264 E8 0.512
+cell ('tgt', 'lp', 'T5'): n 29, rho 1.67, gamma 1.267 (exact 0.00), gamma*_min 0.604, best c 0.55 (err 0.393) | bound 1.267 min 0.604 E5 0.427 E8 0.451
+      cal       tgt  same  rho_cal  rho_tgt  gamma_cal  gamma_tgt  rho_mm  gamma_mm  c_cal  c_tgt  err_transfer  err_best  regret  err_E5  err_bound
+dual30/T1 dual30/T1  True    0.091    0.125      0.064      0.069   0.320     0.081   0.04   0.04         0.036     0.036   0.000   0.313      0.069
+dual30/T1 dual30/T5 False    0.091    0.333      0.064      0.174   1.301     1.010   0.04   0.11         0.162     0.106   0.056   0.277      0.174
+dual30/T1  dual5/T1 False    0.091    0.174      0.064      0.104   0.648     0.491   0.04   0.07         0.074     0.055   0.019   0.294      0.104
+dual30/T1  dual5/T5 False    0.091    0.684      0.064      0.410   2.019     1.865   0.04   0.21         0.369     0.197   0.172   0.439      0.410
+dual30/T1     lp/T1 False    0.091    1.218      0.064      0.564   2.596     2.183   0.04   0.47         0.523     0.199   0.324   0.264      0.564
+dual30/T1     lp/T5 False    0.091    1.670      0.064      1.267   2.912     2.993   0.04   0.55         1.186     0.393   0.793   0.427      1.267
+dual30/T5 dual30/T1 False    1.174    0.125      0.288      0.069   2.240     1.430   0.16   0.04         0.120     0.036   0.084   0.313      0.069
+dual30/T5 dual30/T5  True    1.174    0.333      0.288      0.174   1.259     0.502   0.16   0.11         0.121     0.106   0.015   0.277      0.174
+dual30/T5  dual5/T1 False    1.174    0.174      0.288      0.104   1.911     1.020   0.16   0.07         0.120     0.055   0.065   0.294      0.104
+dual30/T5  dual5/T5 False    1.174    0.684      0.288      0.410   0.541     0.353   0.16   0.21         0.248     0.197   0.051   0.439      0.410
+dual30/T5     lp/T1 False    1.174    1.218      0.288      0.564   0.037     0.672   0.16   0.47         0.400     0.199   0.201   0.264      0.564
+dual30/T5     lp/T5 False    1.174    1.670      0.288      1.267   0.352     1.482   0.16   0.55         0.943     0.393   0.550   0.427      1.267
+ dual5/T1 dual30/T1 False    0.096    0.125      0.092      0.069   0.269     0.287   0.04   0.04         0.036     0.036   0.000   0.313      0.069
+ dual5/T1 dual30/T5 False    0.096    0.333      0.092      0.174   1.250     0.642   0.04   0.11         0.162     0.106   0.056   0.277      0.174
+ dual5/T1  dual5/T1  True    0.096    0.174      0.092      0.104   0.598     0.123   0.04   0.07         0.074     0.055   0.019   0.294      0.104
+ dual5/T1  dual5/T5 False    0.096    0.684      0.092      0.410   1.968     1.497   0.04   0.21         0.369     0.197   0.172   0.439      0.410
+ dual5/T1     lp/T1 False    0.096    1.218      0.092      0.564   2.546     1.815   0.04   0.47         0.523     0.199   0.324   0.264      0.564
+ dual5/T1     lp/T5 False    0.096    1.670      0.092      1.267   2.861     2.625   0.04   0.55         1.186     0.393   0.793   0.427      1.267
+ dual5/T5 dual30/T1 False    1.387    0.125      0.484      0.069   2.406     1.950   0.27   0.04         0.159     0.036   0.123   0.313      0.069
+ dual5/T5 dual30/T5 False    1.387    0.333      0.484      0.174   1.425     1.021   0.27   0.11         0.178     0.106   0.072   0.277      0.174
+ dual5/T5  dual5/T1 False    1.387    0.174      0.484      0.104   2.078     1.540   0.27   0.07         0.143     0.055   0.088   0.294      0.104
+ dual5/T5  dual5/T5  True    1.387    0.684      0.484      0.410   0.707     0.166   0.27   0.21         0.242     0.197   0.045   0.439      0.410
+ dual5/T5     lp/T1 False    1.387    1.218      0.484      0.564   0.130     0.152   0.27   0.47         0.288     0.199   0.089   0.264      0.564
+ dual5/T5     lp/T5 False    1.387    1.670      0.484      1.267   0.186     0.962   0.27   0.55         0.720     0.393   0.327   0.427      1.267
+    lp/T1 dual30/T1 False    0.407    0.125      0.321      0.069   1.180     1.541   0.14   0.04         0.111     0.036   0.075   0.313      0.069
+    lp/T1 dual30/T5 False    0.407    0.333      0.321      0.174   0.199     0.612   0.14   0.11         0.136     0.106   0.029   0.277      0.174
+    lp/T1  dual5/T1 False    0.407    0.174      0.321      0.104   0.851     1.131   0.14   0.07         0.107     0.055   0.052   0.294      0.104
+    lp/T1  dual5/T5 False    0.407    0.684      0.321      0.410   0.519     0.243   0.14   0.21         0.268     0.197   0.071   0.439      0.410
+    lp/T1     lp/T1  True    0.407    1.218      0.321      0.564   1.097     0.561   0.14   0.47         0.421     0.199   0.221   0.264      0.564
+    lp/T1     lp/T5 False    0.407    1.670      0.321      1.267   1.413     1.371   0.14   0.55         0.983     0.393   0.591   0.427      1.267
+    lp/T5 dual30/T1 False    1.651    0.125      0.522      0.069   2.581     2.025   0.31   0.04         0.163     0.036   0.127   0.313      0.069
+    lp/T5 dual30/T5 False    1.651    0.333      0.522      0.174   1.600     1.096   0.31   0.11         0.215     0.106   0.109   0.277      0.174
+    lp/T5  dual5/T1 False    1.651    0.174      0.522      0.104   2.252     1.614   0.31   0.07         0.154     0.055   0.099   0.294      0.104
+    lp/T5  dual5/T5 False    1.651    0.684      0.522      0.410   0.882     0.241   0.31   0.21         0.279     0.197   0.082   0.439      0.410
+    lp/T5     lp/T1 False    1.651    1.218      0.522      0.564   0.304     0.078   0.31   0.47         0.273     0.199   0.073   0.264      0.564
+    lp/T5     lp/T5  True    1.651    1.670      0.522      1.267   0.011     0.888   0.31   0.55         0.639     0.393   0.246   0.427      1.267
+
+M1 Spearman(rho-mismatch, regret) over 36 pairs = 0.375 -> FAILED
+M2 within x1.5: 9 pairs, median regret 0.089 -> FAILED
+M2 beyond x3: 19 pairs, median regret 0.109 -> HELD
+M3 Spearman(rho, c) over 12 cells = 0.965 -> HELD
+M4 rho 0.375 vs gamma 0.663 -> FAILED
+M5 as registered: 1.000 (true by definition) | [not registered] forecast from the run quantile: agreement 0.981 on 309 instance-cells
+[descr] lp/T1: n 46, exact 0.02, gamma median 0.49, rho<0.42 0.39, rho>1 0.50
+[descr] lp/T5: n 57, exact 0.04, gamma median 0.83, rho<0.42 0.32, rho>1 0.58
+[descr] dual5/T1: n 46, exact 0.04, gamma median 0.10, rho<0.42 0.70, rho>1 0.26
+[descr] dual5/T5: n 57, exact 0.05, gamma median 0.48, rho<0.42 0.42, rho>1 0.51
+[descr] dual30/T1: n 46, exact 0.07, gamma median 0.07, rho<0.42 0.70, rho>1 0.26
+[descr] dual30/T5: n 57, exact 0.07, gamma median 0.25, rho<0.42 0.47, rho>1 0.46
+[guide] lp/T1: n 46 | bound 0.486 min 0.667 E5 0.289 E8 0.559 | old guide 0.313 (worse) G2 0.289 (tied) | pick 0.289 | step1 0.00
+[guide] lp/T5: n 57 | bound 0.905 min 0.548 E5 0.455 E8 0.405 | old guide 0.600 (worse) G2 0.468 (worse) | pick 0.405 | step1 0.00
+[guide] dual5/T1: n 46 | bound 0.099 min 0.667 E5 0.369 E8 0.519 | old guide 0.087 (better) G2 0.099 (worse) | pick 0.099 | step1 0.00
+[guide] dual5/T5: n 57 | bound 0.484 min 0.540 E5 0.389 E8 0.360 | old guide 0.388 (worse) G2 0.400 (worse) | pick 0.360 | step1 0.00
+[guide] dual30/T1: n 46 | bound 0.069 min 0.667 E5 0.369 E8 0.537 | old guide 0.069 (tied) G2 0.069 (tied) | pick 0.069 | step1 0.01
+[guide] dual30/T5: n 57 | bound 0.259 min 0.606 E5 0.329 E8 0.374 | old guide 0.230 (better) G2 0.288 (worse) | pick 0.259 | step1 0.00
+M6 -> HELD

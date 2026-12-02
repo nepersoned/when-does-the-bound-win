@@ -1,0 +1,27 @@
+dropped 0 []
+cell ('cal', 'T0.5/dual3'): n 20, rho 0.04, gamma 0.010, gamma*min 0.212, H-ratio 3.28, best c 0.04
+cell ('cal', 'T0.5/dual30'): n 20, rho 0.01, gamma 0.004, gamma*min 0.212, H-ratio 11.66, best c 0.01
+cell ('cal', 'T0.5/lp'): n 20, rho 0.05, gamma 0.013, gamma*min 0.215, H-ratio 3.40, best c 0.06
+cell ('cal', 'T3/dual3'): n 20, rho 0.06, gamma 0.048, gamma*min 0.962, H-ratio 1.96, best c 0.04
+cell ('cal', 'T3/dual30'): n 20, rho 0.02, gamma 0.015, gamma*min 0.962, H-ratio 3.73, best c 0.01
+cell ('cal', 'T3/lp'): n 20, rho 0.08, gamma 0.059, gamma*min 0.979, H-ratio 1.80, best c 0.06
+cell ('tgt', 'T0.5/dual3'): n 20, rho 0.02, gamma 0.010, gamma*min 0.516, H-ratio 2.81, best c 0.01
+cell ('tgt', 'T0.5/dual30'): n 20, rho 0.01, gamma 0.006, gamma*min 0.516, H-ratio 22.67, best c 0.01
+cell ('tgt', 'T0.5/lp'): n 20, rho 0.02, gamma 0.012, gamma*min 0.516, H-ratio 2.83, best c 0.02
+cell ('tgt', 'T3/dual3'): n 20, rho 0.04, gamma 0.036, gamma*min 0.862, H-ratio 2.75, best c 0.03
+cell ('tgt', 'T3/dual30'): n 20, rho 0.02, gamma 0.014, gamma*min 0.862, H-ratio 59.68, best c 0.01
+cell ('tgt', 'T3/lp'): n 20, rho 0.06, gamma 0.046, gamma*min 0.862, H-ratio 2.41, best c 0.05
+F1 calibration H-ratios [3.4, 3.28, 11.66, 1.8, 1.96, 3.73]: 2 of 6 <= 2 -> FAILED
+F2 Spearman(rho-mismatch, regret) = 0.620 -> not applicable (F1 failed)
+F3 rho 0.620 vs gamma 0.289; gamma*min by run type {'T0.5': np.float64(0.36542648130153843), 'T3': np.float64(0.9117804809309521)} -> HELD
+[descr] Spearman difference +0.33, 95% instance bootstrap [-0.20, +0.46]
+[descr] regret within x1.5: 0.002 (11), beyond x3: 0.018 (12); c vs rho 0.91; rho range 0.01-0.08
+           cell  guide  gated  pick  oracle_c    E5  gate_share v_guide plain_guide v_gated plain_gated
+ CFL T0.5/dual3  0.006  0.134 0.010     0.005 0.137       0.610 indist.      better indist.       worse
+CFL T0.5/dual30  0.003  0.137 0.004     0.002 0.140       0.840 indist.      better indist.       worse
+    CFL T0.5/lp  0.007  0.134 0.012     0.006 0.134       0.660 indist.      better indist.       worse
+   CFL T3/dual3  0.017  0.034 0.043     0.014 0.483       0.450 indist.      better indist.      better
+  CFL T3/dual30  0.015  0.498 0.012     0.010 0.498       0.755 indist.       worse indist.       worse
+      CFL T3/lp  0.019  0.023 0.057     0.017 0.478       0.350  better      better indist.      better
+F4 guide better than pick on 5 of 6 cells -> HELD
+F5 split-half per instance, n 198: Spearman 0.727, median |diff| 0.005 -> HELD

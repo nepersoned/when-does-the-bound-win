@@ -1,0 +1,75 @@
+[a] JSP small / weak                 ncal 3 | bound 0.494 E5 0.249 E8 0.361 min 0.583 | old 0.258 G2 0.261 picks {'E5': 0.38, 'calibrated': 0.28, 'bound': 0.26, 'E8': 0.09} | pick 0.249 | old worse G2 worse
+[a] JSP small / weak                 ncal 5 | bound 0.494 E5 0.249 E8 0.361 min 0.583 | old 0.231 G2 0.252 picks {'calibrated': 0.34, 'E5': 0.32, 'bound': 0.22, 'E8': 0.11} | pick 0.249 | old better G2 worse
+[a] JSP small / strong               ncal 3 | bound 0.142 E5 0.298 E8 0.357 min 0.591 | old 0.142 G2 0.142 picks {'bound': 0.6, 'calibrated': 0.22, 'E5': 0.16, 'E8': 0.02} | pick 0.142 | old tied G2 tied
+[a] JSP small / strong               ncal 5 | bound 0.142 E5 0.298 E8 0.359 min 0.594 | old 0.137 G2 0.142 picks {'bound': 0.48, 'calibrated': 0.34, 'E5': 0.14, 'E8': 0.03} | pick 0.142 | old better G2 worse
+[a] JSP small / cpsat10              ncal 3 | bound 0.000 E5 0.318 E8 0.352 min 0.588 | old 0.000 G2 0.000 picks {'bound': 0.84, 'calibrated': 0.16} | pick 0.000 | old tie0 G2 tie0
+[a] JSP small / cpsat10              ncal 5 | bound 0.000 E5 0.318 E8 0.370 min 0.593 | old 0.000 G2 0.000 picks {'bound': 0.9, 'calibrated': 0.1} | pick 0.000 | old tie0 G2 tie0
+[a] RCPSP small / weak               ncal 3 | bound 3.456 E5 1.174 E8 0.302 min 0.400 | old 0.400 G2 0.303 picks {'E8': 0.57, 'calibrated': 0.35, 'E5': 0.07, 'bound': 0.0} | pick 0.302 | old worse G2 worse
+[a] RCPSP small / weak               ncal 5 | bound 3.456 E5 1.172 E8 0.300 min 0.400 | old 0.364 G2 0.306 picks {'E8': 0.56, 'calibrated': 0.4, 'E5': 0.04} | pick 0.300 | old worse G2 worse
+[a] RCPSP small / strong             ncal 3 | bound 3.000 E5 1.050 E8 0.317 min 0.369 | old 0.369 G2 0.317 picks {'E8': 0.61, 'calibrated': 0.32, 'E5': 0.08} | pick 0.317 | old worse G2 tied
+[a] RCPSP small / strong             ncal 5 | bound 3.062 E5 1.050 E8 0.317 min 0.364 | old 0.360 G2 0.320 picks {'E8': 0.48, 'calibrated': 0.47, 'E5': 0.05} | pick 0.317 | old worse G2 worse
+[a] RCPSP small / cpsat10            ncal 3 | bound 0.000 E5 0.197 E8 0.211 min 0.400 | old 0.000 G2 0.000 picks {'bound': 1.0, 'E8': 0.0} | pick 0.000 | old tie0 G2 tie0
+[a] RCPSP small / cpsat10            ncal 5 | bound 0.000 E5 0.197 E8 0.218 min 0.382 | old 0.000 G2 0.000 picks {'bound': 1.0} | pick 0.000 | old tie0 G2 tie0
+[a] JSP hard ILS / weak              ncal 3 | bound 0.532 E5 0.233 E8 0.580 min 0.751 | old 0.259 G2 0.241 picks {'E5': 0.55, 'calibrated': 0.24, 'bound': 0.21} | pick 0.233 | old worse G2 worse
+[a] JSP hard ILS / weak              ncal 5 | bound 0.532 E5 0.228 E8 0.573 min 0.746 | old 0.259 G2 0.241 picks {'E5': 0.54, 'calibrated': 0.32, 'bound': 0.15} | pick 0.228 | old worse G2 worse
+[a] JSP hard ILS / strong            ncal 3 | bound 0.252 E5 0.349 E8 0.580 min 0.746 | old 0.150 G2 0.155 picks {'calibrated': 0.6, 'bound': 0.4} | pick 0.252 | old better G2 better
+[a] JSP hard ILS / strong            ncal 5 | bound 0.233 E5 0.362 E8 0.580 min 0.751 | old 0.150 G2 0.163 picks {'calibrated': 0.62, 'bound': 0.38} | pick 0.233 | old better G2 better
+[a] JSP hard ILS / cpsat10           ncal 3 | bound 0.154 E5 0.384 E8 0.580 min 0.751 | old 0.104 G2 0.110 picks {'calibrated': 0.57, 'bound': 0.42} | pick 0.154 | old better G2 better
+[a] JSP hard ILS / cpsat10           ncal 5 | bound 0.133 E5 0.384 E8 0.580 min 0.751 | old 0.101 G2 0.131 picks {'calibrated': 0.53, 'bound': 0.47} | pick 0.133 | old better G2 better
+[a] JSP hard CP-SAT runs / strong    ncal 3 | bound 0.604 E5 0.383 E8 0.818 min 0.986 | old 0.447 G2 0.487 picks {'bound': 0.38, 'calibrated': 0.32, 'E5': 0.3, 'E8': 0.0} | pick 0.383 | old worse G2 worse
+[a] JSP hard CP-SAT runs / strong    ncal 5 | bound 0.617 E5 0.398 E8 0.818 min 0.986 | old 0.434 G2 0.422 picks {'E5': 0.44, 'bound': 0.34, 'calibrated': 0.21, 'E8': 0.01} | pick 0.398 | old worse G2 worse
+[a] TSP 2opt large / weak            ncal 3 | bound 1.859 E5 0.470 E8 0.321 min 0.518 | old 0.232 G2 0.295 picks {'calibrated': 0.56, 'E8': 0.3, 'E5': 0.14} | pick 0.321 | old better G2 better
+[a] TSP 2opt large / weak            ncal 5 | bound 1.858 E5 0.463 E8 0.321 min 0.496 | old 0.222 G2 0.239 picks {'calibrated': 0.69, 'E8': 0.24, 'E5': 0.06} | pick 0.321 | old better G2 better
+[a] TSP 2opt large / hk              ncal 3 | bound 0.200 E5 0.258 E8 0.283 min 0.496 | old 0.078 G2 0.114 picks {'calibrated': 0.55, 'E5': 0.2, 'bound': 0.18, 'E8': 0.07} | pick 0.200 | old better G2 better
+[a] TSP 2opt large / hk              ncal 5 | bound 0.200 E5 0.256 E8 0.283 min 0.496 | old 0.072 G2 0.082 picks {'calibrated': 0.8, 'E5': 0.1, 'bound': 0.08, 'E8': 0.02} | pick 0.200 | old better G2 better
+[a] TSP ils large / hk               ncal 3 | bound 0.508 E5 0.223 E8 0.274 min 0.406 | old 0.284 G2 0.257 picks {'E5': 0.45, 'calibrated': 0.28, 'E8': 0.22, 'bound': 0.06} | pick 0.223 | old worse G2 worse
+[a] TSP ils large / hk               ncal 5 | bound 0.490 E5 0.225 E8 0.277 min 0.406 | old 0.274 G2 0.274 picks {'E5': 0.42, 'calibrated': 0.3, 'E8': 0.28, 'bound': 0.01} | pick 0.225 | old worse G2 worse
+[a] GAP large / lp                   ncal 3 | bound 0.146 E5 0.339 E8 0.500 min 0.674 | old 0.035 G2 0.035 picks {'calibrated': 0.98, 'bound': 0.02} | pick 0.146 | old better G2 better
+[a] GAP large / lp                   ncal 5 | bound 0.146 E5 0.340 E8 0.498 min 0.674 | old 0.035 G2 0.035 picks {'calibrated': 1.0} | pick 0.146 | old better G2 better
+[a] GAP large / dual10               ncal 3 | bound 0.000 E5 0.391 E8 0.500 min 0.674 | old 0.000 G2 0.000 picks {'bound': 0.78, 'calibrated': 0.22} | pick 0.000 | old tie0 G2 tie0
+[a] GAP large / dual10               ncal 5 | bound 0.000 E5 0.388 E8 0.493 min 0.674 | old 0.000 G2 0.000 picks {'bound': 0.87, 'calibrated': 0.13} | pick 0.000 | old tie0 G2 tie0
+[a] Weise / weak                     ncal 3 | bound 1.691 E5 0.714 E8 0.538 min 0.710 | old 1.680 G2 1.928 picks {'bound': 0.5, 'E8': 0.5} | pick 0.289 | old worse G2 worse
+[a] Weise / strong                   ncal 3 | bound 0.726 E5 0.500 E8 0.534 min 0.709 | old 1.062 G2 1.110 picks {'bound': 0.5, 'E8': 0.5} | pick 0.138 | old worse G2 worse
+[b] test2 lp/ls                      ncal 3 | bound 0.195 E5 0.374 E8 0.600 min 0.753 | old 0.018 G2 0.018 picks {'calibrated': 1.0} | pick 0.195 | old better G2 better
+[b] test2 lp/ls                      ncal 5 | bound 0.195 E5 0.371 E8 0.620 min 0.759 | old 0.018 G2 0.018 picks {'calibrated': 1.0} | pick 0.195 | old better G2 better
+[b] test2 lp/ils                     ncal 3 | bound 0.323 E5 0.330 E8 0.640 min 0.785 | old 0.028 G2 0.028 picks {'calibrated': 1.0} | pick 0.323 | old better G2 better
+[b] test2 lp/ils                     ncal 5 | bound 0.322 E5 0.330 E8 0.640 min 0.785 | old 0.024 G2 0.024 picks {'calibrated': 1.0} | pick 0.322 | old better G2 better
+[b] test2 dual1/ls                   ncal 3 | bound 0.077 E5 0.414 E8 0.600 min 0.753 | old 0.017 G2 0.017 picks {'calibrated': 1.0} | pick 0.077 | old better G2 better
+[b] test2 dual1/ls                   ncal 5 | bound 0.073 E5 0.416 E8 0.600 min 0.759 | old 0.014 G2 0.014 picks {'calibrated': 1.0} | pick 0.073 | old better G2 better
+[b] test2 dual1/ils                  ncal 3 | bound 0.126 E5 0.412 E8 0.646 min 0.785 | old 0.019 G2 0.019 picks {'calibrated': 1.0} | pick 0.126 | old better G2 better
+[b] test2 dual1/ils                  ncal 5 | bound 0.126 E5 0.412 E8 0.653 min 0.785 | old 0.019 G2 0.019 picks {'calibrated': 1.0} | pick 0.126 | old better G2 better
+[b] test2 dual10/ls                  ncal 3 | bound 0.067 E5 0.418 E8 0.620 min 0.759 | old 0.014 G2 0.014 picks {'calibrated': 1.0} | pick 0.067 | old better G2 better
+[b] test2 dual10/ls                  ncal 5 | bound 0.068 E5 0.418 E8 0.620 min 0.759 | old 0.014 G2 0.014 picks {'calibrated': 1.0} | pick 0.068 | old better G2 better
+[b] test2 dual10/ils                 ncal 3 | bound 0.107 E5 0.420 E8 0.653 min 0.785 | old 0.022 G2 0.022 picks {'calibrated': 1.0} | pick 0.107 | old better G2 better
+[b] test2 dual10/ils                 ncal 5 | bound 0.109 E5 0.420 E8 0.653 min 0.785 | old 0.022 G2 0.022 picks {'calibrated': 1.0} | pick 0.109 | old better G2 better
+[b] test3 lp/ls                      ncal 3 | bound 0.207 E5 0.368 E8 0.622 min 0.767 | old 0.020 G2 0.020 picks {'calibrated': 1.0} | pick 0.207 | old better G2 better
+[b] test3 lp/ls                      ncal 5 | bound 0.208 E5 0.369 E8 0.624 min 0.769 | old 0.017 G2 0.017 picks {'calibrated': 1.0} | pick 0.208 | old better G2 better
+[b] test3 g0.25/ls                   ncal 3 | bound 0.250 E5 0.350 E8 0.618 min 0.767 | old 0.016 G2 0.016 picks {'calibrated': 1.0} | pick 0.250 | old better G2 better
+[b] test3 g0.25/ls                   ncal 5 | bound 0.250 E5 0.352 E8 0.618 min 0.771 | old 0.016 G2 0.016 picks {'calibrated': 1.0} | pick 0.250 | old better G2 better
+[b] test3 g0.75/ls                   ncal 3 | bound 0.750 E5 0.145 E8 0.627 min 0.767 | old 0.030 G2 0.030 picks {'calibrated': 1.0} | pick 0.145 | old better G2 better
+[b] test3 g0.75/ls                   ncal 5 | bound 0.750 E5 0.145 E8 0.627 min 0.767 | old 0.030 G2 0.030 picks {'calibrated': 1.0} | pick 0.145 | old better G2 better
+[b] test3 g2.0/ls                    ncal 3 | bound 2.000 E5 0.366 E8 0.627 min 0.769 | old 0.042 G2 0.042 picks {'calibrated': 1.0} | pick 0.366 | old better G2 better
+[b] test3 g2.0/ls                    ncal 5 | bound 2.000 E5 0.370 E8 0.627 min 0.763 | old 0.045 G2 0.045 picks {'calibrated': 1.0} | pick 0.370 | old better G2 better
+[b] test3 lp/ils5000                 ncal 3 | bound 0.981 E5 0.088 E8 0.429 min 0.659 | old 0.099 G2 0.088 picks {'E5': 0.73, 'calibrated': 0.27} | pick 0.088 | old worse G2 tied
+[b] test3 lp/ils5000                 ncal 5 | bound 0.980 E5 0.080 E8 0.427 min 0.659 | old 0.094 G2 0.088 picks {'E5': 0.66, 'calibrated': 0.34} | pick 0.080 | old worse G2 worse
+[b] test3 g0.25/ils5000              ncal 3 | bound 0.250 E5 0.281 E8 0.431 min 0.651 | old 0.029 G2 0.029 picks {'calibrated': 1.0} | pick 0.250 | old better G2 better
+[b] test3 g0.25/ils5000              ncal 5 | bound 0.250 E5 0.274 E8 0.427 min 0.637 | old 0.028 G2 0.028 picks {'calibrated': 1.0} | pick 0.250 | old better G2 better
+[b] test3 g0.75/ils5000              ncal 3 | bound 0.750 E5 0.084 E8 0.420 min 0.659 | old 0.055 G2 0.056 picks {'calibrated': 0.84, 'E5': 0.16} | pick 0.084 | old better G2 better
+[b] test3 g0.75/ils5000              ncal 5 | bound 0.750 E5 0.082 E8 0.424 min 0.659 | old 0.055 G2 0.056 picks {'calibrated': 0.89, 'E5': 0.11} | pick 0.082 | old better G2 better
+[b] test3 g2.0/ils5000               ncal 3 | bound 2.000 E5 0.431 E8 0.421 min 0.659 | old 0.077 G2 0.077 picks {'calibrated': 1.0} | pick 0.421 | old better G2 better
+[b] test3 g2.0/ils5000               ncal 5 | bound 2.000 E5 0.431 E8 0.428 min 0.659 | old 0.077 G2 0.077 picks {'calibrated': 1.0} | pick 0.424 | old better G2 better
+[b] test3 lp/port30                  ncal 3 | bound 0.230 E5 0.041 E8 0.142 min 0.230 | old 0.027 G2 0.031 picks {'calibrated': 0.64, 'E5': 0.36} | pick 0.041 | old better G2 better
+[b] test3 lp/port30                  ncal 5 | bound 0.230 E5 0.041 E8 0.140 min 0.228 | old 0.029 G2 0.029 picks {'calibrated': 0.78, 'E5': 0.22} | pick 0.041 | old better G2 better
+[b] test3 g0.25/port30               ncal 3 | bound 0.250 E5 0.031 E8 0.145 min 0.227 | old 0.019 G2 0.022 picks {'calibrated': 0.7, 'E5': 0.3} | pick 0.031 | old better G2 better
+[b] test3 g0.25/port30               ncal 5 | bound 0.250 E5 0.031 E8 0.150 min 0.227 | old 0.020 G2 0.022 picks {'calibrated': 0.72, 'E5': 0.28} | pick 0.031 | old better G2 better
+[b] test3 g0.75/port30               ncal 3 | bound 0.750 E5 0.175 E8 0.133 min 0.224 | old 0.033 G2 0.033 picks {'calibrated': 1.0} | pick 0.133 | old better G2 better
+[b] test3 g0.75/port30               ncal 5 | bound 0.750 E5 0.177 E8 0.133 min 0.222 | old 0.029 G2 0.029 picks {'calibrated': 1.0} | pick 0.133 | old better G2 better
+[b] test3 g2.0/port30                ncal 3 | bound 2.000 E5 0.686 E8 0.145 min 0.227 | old 0.038 G2 0.038 picks {'calibrated': 1.0} | pick 0.145 | old better G2 better
+[b] test3 g2.0/port30                ncal 5 | bound 2.000 E5 0.686 E8 0.145 min 0.227 | old 0.038 G2 0.038 picks {'calibrated': 1.0} | pick 0.145 | old better G2 better
+set a ncal 3: pairs 17 old {'worse': 8, 'better': 5, 'tie0': 3, 'tied': 1} G2 {'worse': 7, 'better': 5, 'tie0': 3, 'tied': 2} | G2 - old: median +0.000, max +0.248, G2<old on 4
+set a ncal 5: pairs 17 old {'better': 7, 'worse': 7, 'tie0': 3} G2 {'worse': 9, 'better': 5, 'tie0': 3} | G2 - old: median +0.000, max +0.248, G2<old on 4
+set b ncal 3: pairs 18 old {'better': 17, 'worse': 1} G2 {'better': 17, 'tied': 1} | G2 - old: median +0.000, max +0.004, G2<old on 1
+set b ncal 5: pairs 18 old {'better': 17, 'worse': 1} G2 {'better': 17, 'worse': 1} | G2 - old: median +0.000, max +0.002, G2<old on 1
+P1 (b, ncal 5): G2 worse than pick on 1 of 18 (<= 6) -> HELD
+P2 (b, ncal 5): max G2-old +0.002, cells with G2 < old 1 -> HELD
+P3 (a, ncal 5): G2 worse on 9 of 17 (<= 5) -> FAILED

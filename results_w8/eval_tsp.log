@@ -1,0 +1,37 @@
+instances 48
+trained baselines on 51200 synthetic rows; ratio c = 0.588
+  env = d[(d.k == 10) & (d.gamma >= 0)].groupby("gamma")[["E4_maxlb_spacing", "E5_ratio", "E6_qr", "E7_gbm", "E9_v2"]].median().min(1)
+             n           L          H     hit  gap_med  rel_weak  rel_hk     sec
+count   48.000      48.000     48.000  48.000   48.000    48.000  48.000  48.000
+mean   246.021   34108.688   3096.500   0.007    7.416    11.580   1.854   0.004
+std    193.571   33553.011   5777.750   0.033   10.326     3.768   2.394   0.011
+min     51.000     426.000     10.000   0.000    1.926     5.002   0.000   0.000
+25%    100.750    7349.750    293.625   0.000    3.329     9.040   0.606   0.000
+50%    155.500   24135.500    943.750   0.000    4.226    11.040   0.987   0.000
+75%    303.750   48371.250   2732.125   0.000    6.043    13.536   1.637   0.002
+max    783.000  126643.000  32314.000   0.220   57.270    24.766   9.866   0.050
+H>0 tasks: 48  median run gap %: 4.23  HK exact: 1
+
+gamma*_min: {5: 0.595, 10: 0.392, 20: 0.285}  beta5 2.6  forecast k10 0.462  k20 0.356
+
+k=10 sweep:
+       E1_min  E2_lb  E5_ratio  E8_v1b  E9_v2  E7_gbm
+gamma                                                
+0.00    0.392   0.00     0.231   0.000  0.190   0.094
+0.01    0.392   0.01     0.227   0.010  0.185   0.091
+0.03    0.392   0.03     0.218   0.030  0.175   0.085
+0.10    0.392   0.10     0.190   0.100  0.149   0.086
+0.30    0.392   0.30     0.122   0.292  0.093   0.221
+1.00    0.392   1.00     0.181   0.292  0.376   0.231
+3.00    0.392   3.00     1.004   0.292  1.903   1.295
+envelope crossover (first grid gamma): 0.1
+no-bound k=10: {'E1_min': 0.392, 'E3_spacing': 0.279, 'E6_qr': 0.251, 'E7_gbm': 0.293, 'E8_v1b': 0.292}
+gamma_real median weak / HK: 2.437 0.215  share HK < 0.42 gamma*_min: 0.4  share HK < gamma*_min: 0.67
+
+small/large tasks with H>0: 23 25
+
+real bounds, k=10, errors / H (large instances, transfer from small)
+ bound  gamma_med  c_transfer  bound only   min    E5    E8  calibrated c                   gain E8 (paired)         gain calibrated c (paired)  20% c  20% blend  20% bound
+  weak      1.805        0.90       1.805 0.507 0.483 0.319         0.313 +1.464 [+1.163,+1.962] mean +1.585 +1.588 [+1.217,+2.037] mean +1.634   0.88      0.239      2.437
+strong      0.188        0.37       0.188 0.507 0.256 0.267         0.123 -0.010 [-0.202,+0.019] mean -0.008 +0.111 [+0.011,+0.176] mean +0.127   0.24      0.093      0.215
+median H in % of L (large): 4.92

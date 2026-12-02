@@ -1,0 +1,67 @@
+instances 45
+trained baselines on 51200 synthetic rows; ratio c = 0.588
+gap_small_5x20_0 0
+gap_small_5x20_1 0
+gap_small_5x20_2 1
+gap_small_5x20_3 1
+gap_small_5x20_4 1
+gap_small_5x20_5 1
+gap_small_5x20_6 1
+gap_small_5x20_7 2
+gap_small_5x20_8 2
+gap_small_5x20_9 2
+gap_small_5x20_10 2
+gap_small_5x20_11 3
+gap_small_5x20_12 3
+gap_small_5x20_13 3
+gap_small_5x20_14 3
+gap_small_5x20_15 4
+gap_small_5x20_16 4
+gap_small_5x20_17 4
+gap_small_5x20_18 4
+gap_small_5x20_19 5
+gap_large_5x30_0 5
+gap_large_5x30_1 5
+gap_large_5x30_2 5
+gap_large_5x30_3 5
+gap_large_5x30_4 6
+gap_large_5x30_5 6
+gap_large_5x30_6 6
+gap_large_5x30_7 6
+gap_large_5x30_8 6
+gap_large_5x30_9 7
+gap_large_5x30_10 7
+gap_large_5x30_11 7
+gap_large_5x30_12 7
+gap_large_5x40_0 7
+gap_large_5x40_1 7
+gap_large_5x40_2 8
+gap_large_5x40_3 8
+gap_large_5x40_4 8
+gap_large_5x40_5 8
+gap_large_5x40_6 9
+gap_large_5x40_7 9
+gap_large_5x40_8 9
+gap_large_5x40_9 9
+gap_large_5x40_10 9
+gap_large_5x40_11 10
+
+gamma*_min: {5: 0.735, 10: 0.667, 20: 0.576}  beta5 4.39  forecast k10 0.632  k20 0.542  beta_k {5: 4.39, 10: 4.96, 20: 4.87}
+
+k=10 sweep:
+       E1_min  E2_lb  E5_ratio  E8_v1b  E9_v2  E7_gbm
+gamma                                                
+0.00    0.667   0.00     0.392   0.438  0.304   0.443
+0.01    0.667   0.01     0.388   0.438  0.297   0.443
+0.03    0.667   0.03     0.380   0.438  0.283   0.436
+0.10    0.667   0.10     0.351   0.438  0.244   0.413
+0.30    0.667   0.30     0.269   0.438  0.115   0.348
+1.00    0.667   1.00     0.054   0.438  0.402   0.290
+3.00    0.667   3.00     0.843   0.438  2.203   2.334
+  env = d[(d.k == 10) & (d.gamma >= 0)].groupby("gamma")[["E4_maxlb_spacing", "E5_ratio", "E6_qr", "E7_gbm", "E9_v2"]].median().min(1)
+envelope: {0.0: 0.304, 0.01: 0.297, 0.03: 0.283, 0.1: 0.244, 0.3: 0.115, 1.0: 0.054, 3.0: 0.563}
+envelope crossover (first grid gamma): 0.3
+no-bound k=10: {'E1_min': 0.667, 'E3_spacing': 0.563, 'E6_qr': 0.55, 'E7_gbm': 0.483, 'E8_v1b': 0.438}
+gamma=3 k=10: {'E5_ratio': 0.843, 'E7_gbm': 2.334, 'E9_v2': 2.203}
+gamma_real median LP / HiGHS10: 0.213 -0.0  share LP < 0.42 gamma*_min: 0.58  share LP < gamma*_min: 0.98
+rel gap LP % median 1.47  LP exact 0  | HiGHS10 rel % median -0.0  exact 35 of 45

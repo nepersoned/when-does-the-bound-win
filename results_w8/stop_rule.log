@@ -1,0 +1,39 @@
+JSP small / weak                 median eps   9.88% good 0.50 | CERT rec 0.61 fsr 0.00 bacc 0.80 | GUIDE rec 0.71 fsr 0.27 bacc 0.73 | E5 rec 0.78 fsr 0.30 bacc 0.72 | MIN rec 1.00 fsr 0.50 bacc 0.50
+JSP small / weak                 1pct   eps   1.00% good 0.12 | CERT rec 0.81 fsr 0.00 bacc 0.90 | GUIDE rec 0.83 fsr 0.11 bacc 0.91 | E5 rec 0.83 fsr 0.06 bacc 0.91 | MIN rec 1.00 fsr 0.88 bacc 0.50
+JSP small / strong               median eps   9.80% good 0.50 | CERT rec 0.67 fsr 0.00 bacc 0.83 | GUIDE rec 0.72 fsr 0.18 bacc 0.78 | E5 rec 1.00 fsr 0.43 bacc 0.62 | MIN rec 1.00 fsr 0.50 bacc 0.50
+JSP small / strong               1pct   eps   1.00% good 0.12 | CERT rec 0.97 fsr 0.00 bacc 0.98 | GUIDE rec 0.97 fsr 0.04 bacc 0.98 | E5 rec 0.97 fsr 0.14 bacc 0.97 | MIN rec 1.00 fsr 0.88 bacc 0.50
+JSP small / cpsat10              median eps   9.81% good 0.50 | CERT rec 0.96 fsr 0.00 bacc 0.98 | GUIDE rec 0.97 fsr 0.02 bacc 0.98 | E5 rec 1.00 fsr 0.48 bacc 0.54 | MIN rec 1.00 fsr 0.50 bacc 0.50
+JSP small / cpsat10              1pct   eps   1.00% good 0.12 | CERT rec 1.00 fsr 0.00 bacc 1.00 | GUIDE rec 1.00 fsr 0.01 bacc 1.00 | E5 rec 1.00 fsr 0.36 bacc 0.96 | MIN rec 1.00 fsr 0.88 bacc 0.50
+RCPSP small / weak               median eps   1.72% good 0.50 | CERT rec 0.06 fsr 0.00 bacc 0.53 | GUIDE rec 0.72 fsr 0.46 bacc 0.55 | E5 rec 0.19 fsr 0.11 bacc 0.58 | MIN rec 1.00 fsr 0.50 bacc 0.50
+RCPSP small / weak               1pct   eps   1.00% good 0.37 | CERT rec 0.04 fsr 0.00 bacc 0.52 | GUIDE rec 0.60 fsr 0.58 bacc 0.56 | E5 rec 0.09 fsr 0.25 bacc 0.54 | MIN rec 1.00 fsr 0.63 bacc 0.50
+RCPSP small / strong             median eps   1.75% good 0.50 | CERT rec 0.09 fsr 0.00 bacc 0.54 | GUIDE rec 0.72 fsr 0.45 bacc 0.56 | E5 rec 0.20 fsr 0.13 bacc 0.59 | MIN rec 1.00 fsr 0.50 bacc 0.50
+RCPSP small / strong             1pct   eps   1.00% good 0.37 | CERT rec 0.05 fsr 0.00 bacc 0.52 | GUIDE rec 0.57 fsr 0.57 bacc 0.57 | E5 rec 0.10 fsr 0.29 bacc 0.54 | MIN rec 1.00 fsr 0.63 bacc 0.50
+RCPSP small / cpsat10            median eps   1.75% good 0.50 | CERT rec 0.99 fsr 0.00 bacc 0.99 | GUIDE rec 0.99 fsr 0.00 bacc 0.99 | E5 rec 0.99 fsr 0.39 bacc 0.67 | MIN rec 1.00 fsr 0.50 bacc 0.50
+RCPSP small / cpsat10            1pct   eps   1.00% good 0.37 | CERT rec 0.99 fsr 0.00 bacc 1.00 | GUIDE rec 0.99 fsr 0.00 bacc 1.00 | E5 rec 0.99 fsr 0.42 bacc 0.78 | MIN rec 1.00 fsr 0.63 bacc 0.50
+JSP hard ILS / weak              median eps  17.10% good 0.50 | CERT rec 0.03 fsr 0.00 bacc 0.51 | GUIDE rec 0.50 fsr 0.58 bacc 0.41 | E5 rec 1.00 fsr 0.50 bacc 0.50 | MIN rec 1.00 fsr 0.50 bacc 0.50
+JSP hard ILS / weak              1pct   eps   1.00% good 0.00 | CERT rec 0.00 fsr 0.00 bacc 0.50 | GUIDE rec 0.00 fsr 0.00 bacc 0.50 | E5 rec 0.00 fsr 0.00 bacc 0.50 | MIN rec 0.00 fsr 1.00 bacc 0.00
+JSP hard ILS / strong            median eps  17.10% good 0.50 | CERT rec 0.26 fsr 0.00 bacc 0.63 | GUIDE rec 0.68 fsr 0.41 bacc 0.60 | E5 rec 1.00 fsr 0.50 bacc 0.50 | MIN rec 1.00 fsr 0.50 bacc 0.50
+JSP hard ILS / strong            1pct   eps   1.00% good 0.00 | CERT rec 0.00 fsr 0.00 bacc 0.50 | GUIDE rec 0.00 fsr 0.00 bacc 0.50 | E5 rec 0.00 fsr 0.00 bacc 0.50 | MIN rec 0.00 fsr 1.00 bacc 0.00
+JSP hard ILS / cpsat10           median eps  17.10% good 0.50 | CERT rec 0.62 fsr 0.00 bacc 0.81 | GUIDE rec 0.81 fsr 0.26 bacc 0.76 | E5 rec 1.00 fsr 0.50 bacc 0.50 | MIN rec 1.00 fsr 0.50 bacc 0.50
+JSP hard ILS / cpsat10           1pct   eps   1.00% good 0.00 | CERT rec 0.00 fsr 0.00 bacc 0.50 | GUIDE rec 0.00 fsr 0.00 bacc 0.50 | E5 rec 0.00 fsr 0.00 bacc 0.50 | MIN rec 0.00 fsr 1.00 bacc 0.00
+JSP hard CP-SAT runs / strong    median eps   9.08% good 0.51 | CERT rec 0.18 fsr 0.00 bacc 0.59 | GUIDE rec 0.62 fsr 0.39 bacc 0.60 | E5 rec 1.00 fsr 0.49 bacc 0.50 | MIN rec 1.00 fsr 0.49 bacc 0.50
+JSP hard CP-SAT runs / strong    1pct   eps   1.00% good 0.00 | CERT rec 0.00 fsr 0.00 bacc 0.50 | GUIDE rec 0.00 fsr 0.00 bacc 0.50 | E5 rec 0.00 fsr 0.00 bacc 0.50 | MIN rec 0.00 fsr 1.00 bacc 0.00
+TSP 2opt large / weak            median eps   2.86% good 0.50 | CERT rec 0.00 fsr 0.00 bacc 0.50 | GUIDE rec 0.64 fsr 0.43 bacc 0.58 | E5 rec 0.00 fsr 0.00 bacc 0.50 | MIN rec 1.00 fsr 0.50 bacc 0.50
+TSP 2opt large / weak            1pct   eps   1.00% good 0.09 | CERT rec 0.00 fsr 0.00 bacc 0.50 | GUIDE rec 0.06 fsr 0.90 bacc 0.50 | E5 rec 0.00 fsr 0.00 bacc 0.50 | MIN rec 1.00 fsr 0.91 bacc 0.50
+TSP 2opt large / hk              median eps   2.86% good 0.50 | CERT rec 0.35 fsr 0.00 bacc 0.67 | GUIDE rec 0.69 fsr 0.16 bacc 0.78 | E5 rec 0.81 fsr 0.43 bacc 0.59 | MIN rec 1.00 fsr 0.50 bacc 0.50
+TSP 2opt large / hk              1pct   eps   1.00% good 0.09 | CERT rec 0.18 fsr 0.00 bacc 0.59 | GUIDE rec 0.29 fsr 0.34 bacc 0.64 | E5 rec 0.56 fsr 0.46 bacc 0.76 | MIN rec 1.00 fsr 0.91 bacc 0.50
+TSP ils large / hk               median eps   1.00% good 0.50 | CERT rec 0.07 fsr 0.00 bacc 0.53 | GUIDE rec 0.48 fsr 0.44 bacc 0.55 | E5 rec 0.64 fsr 0.42 bacc 0.59 | MIN rec 1.00 fsr 0.50 bacc 0.50
+TSP ils large / hk               1pct   eps   1.00% good 0.50 | CERT rec 0.06 fsr 0.00 bacc 0.53 | GUIDE rec 0.43 fsr 0.41 bacc 0.56 | E5 rec 0.63 fsr 0.43 bacc 0.58 | MIN rec 1.00 fsr 0.50 bacc 0.50
+GAP large / lp                   median eps   4.39% good 0.50 | CERT rec 0.21 fsr 0.00 bacc 0.60 | GUIDE rec 0.81 fsr 0.15 bacc 0.83 | E5 rec 1.00 fsr 0.50 bacc 0.50 | MIN rec 1.00 fsr 0.50 bacc 0.50
+GAP large / lp                   1pct   eps   1.00% good 0.00 | CERT rec 0.00 fsr 0.00 bacc 0.50 | GUIDE rec 0.00 fsr 0.00 bacc 0.50 | E5 rec 0.00 fsr 0.00 bacc 0.50 | MIN rec 0.00 fsr 1.00 bacc 0.00
+GAP large / dual10               median eps   4.39% good 0.50 | CERT rec 0.82 fsr 0.00 bacc 0.91 | GUIDE rec 0.85 fsr 0.10 bacc 0.88 | E5 rec 1.00 fsr 0.50 bacc 0.50 | MIN rec 1.00 fsr 0.50 bacc 0.50
+GAP large / dual10               1pct   eps   1.00% good 0.00 | CERT rec 0.00 fsr 0.00 bacc 0.50 | GUIDE rec 0.00 fsr 0.00 bacc 0.50 | E5 rec 0.00 fsr 0.00 bacc 0.50 | MIN rec 0.00 fsr 1.00 bacc 0.00
+Weise / weak                     median eps   4.47% good 0.50 | CERT rec 0.14 fsr 0.00 bacc 0.57 | GUIDE rec 0.27 fsr 0.73 bacc 0.27 | E5 rec 0.27 fsr 0.44 bacc 0.53 | MIN rec 1.00 fsr 0.50 bacc 0.50
+Weise / weak                     1pct   eps   1.00% good 0.14 | CERT rec 0.22 fsr 0.00 bacc 0.61 | GUIDE rec 0.24 fsr 0.90 bacc 0.45 | E5 rec 0.22 fsr 0.35 bacc 0.60 | MIN rec 1.00 fsr 0.86 bacc 0.50
+Weise / strong                   median eps   4.45% good 0.50 | CERT rec 0.27 fsr 0.00 bacc 0.64 | GUIDE rec 0.27 fsr 0.60 bacc 0.43 | E5 rec 0.72 fsr 0.28 bacc 0.72 | MIN rec 1.00 fsr 0.50 bacc 0.50
+Weise / strong                   1pct   eps   1.00% good 0.14 | CERT rec 0.24 fsr 0.00 bacc 0.62 | GUIDE rec 0.24 fsr 0.71 bacc 0.57 | E5 rec 0.24 fsr 0.60 bacc 0.59 | MIN rec 1.00 fsr 0.86 bacc 0.50
+
+S1 GUIDE bacc > CERT on 7 of 17 (>= 10) -> FAILED
+S2 on the 7 guide wins: fsr [0.27, 0.18, 0.41, 0.26, 0.43, 0.16, 0.15] recall [0.71, 0.72, 0.68, 0.81, 0.64, 0.69, 0.81] CERT recall [0.61, 0.67, 0.26, 0.62, 0.0, 0.35, 0.21] -> FAILED
+S3 GUIDE bacc > E5 on 11 of 17 (>= 9) -> HELD
+[descr] eps 1%: GUIDE bacc > CERT on 6 of 17; median recall GUIDE 0.24 CERT 0.05; median fsr GUIDE 0.04

@@ -1,0 +1,37 @@
+cell ('cal', 'HiGHS1/dual30'): n 20, rho 0.48, gamma 0.262, gamma*min 0.553, best c 0.28
+cell ('cal', 'HiGHS1/dual5'): n 20, rho 0.55, gamma 0.303, gamma*min 0.562, best c 0.29
+cell ('cal', 'HiGHS1/lp'): n 20, rho 1.23, gamma 0.782, gamma*min 0.553, best c 0.57
+cell ('cal', 'HiGHS5/dual30'): n 20, rho 1.36, gamma 0.630, gamma*min 0.500, best c 0.54
+cell ('cal', 'HiGHS5/dual5'): n 20, rho 1.52, gamma 0.687, gamma*min 0.500, best c 0.55
+cell ('cal', 'HiGHS5/lp'): n 20, rho 3.71, gamma 1.856, gamma*min 0.500, best c 0.76
+cell ('cal', 'ILS5000/dual30'): n 20, rho 0.51, gamma 0.324, gamma*min 0.657, best c 0.36
+cell ('cal', 'ILS5000/dual5'): n 20, rho 0.61, gamma 0.355, gamma*min 0.647, best c 0.36
+cell ('cal', 'ILS5000/lp'): n 20, rho 1.52, gamma 0.911, gamma*min 0.647, best c 0.56
+cell ('cal', 'LS/dual30'): n 20, rho 0.11, gamma 0.076, gamma*min 0.757, best c 0.08
+cell ('cal', 'LS/dual5'): n 20, rho 0.11, gamma 0.085, gamma*min 0.749, best c 0.09
+cell ('cal', 'LS/lp'): n 20, rho 0.28, gamma 0.204, gamma*min 0.751, best c 0.22
+cell ('cal', 'PORT30/dual30'): n 20, rho 0.39, gamma 0.087, gamma*min 0.209, best c 0.30
+cell ('cal', 'PORT30/dual5'): n 20, rho 0.42, gamma 0.096, gamma*min 0.213, best c 0.27
+cell ('cal', 'PORT30/lp'): n 20, rho 1.10, gamma 0.238, gamma*min 0.213, best c 0.51
+cell ('tgt', 'HiGHS1/dual30'): n 20, rho 0.52, gamma 0.325, gamma*min 0.594, best c 0.32
+cell ('tgt', 'HiGHS1/dual5'): n 20, rho 0.60, gamma 0.379, gamma*min 0.594, best c 0.37
+cell ('tgt', 'HiGHS1/lp'): n 20, rho 1.40, gamma 0.910, gamma*min 0.594, best c 0.56
+cell ('tgt', 'HiGHS5/dual30'): n 20, rho 1.24, gamma 0.588, gamma*min 0.483, best c 0.50
+cell ('tgt', 'HiGHS5/dual5'): n 20, rho 1.46, gamma 0.678, gamma*min 0.493, best c 0.53
+cell ('tgt', 'HiGHS5/lp'): n 20, rho 3.62, gamma 1.625, gamma*min 0.483, best c 0.74
+cell ('tgt', 'ILS5000/dual30'): n 20, rho 0.50, gamma 0.340, gamma*min 0.673, best c 0.35
+cell ('tgt', 'ILS5000/dual5'): n 20, rho 0.61, gamma 0.384, gamma*min 0.667, best c 0.41
+cell ('tgt', 'ILS5000/lp'): n 20, rho 1.56, gamma 0.980, gamma*min 0.655, best c 0.64
+cell ('tgt', 'LS/dual30'): n 20, rho 0.09, gamma 0.073, gamma*min 0.769, best c 0.09
+cell ('tgt', 'LS/dual5'): n 20, rho 0.11, gamma 0.083, gamma*min 0.769, best c 0.10
+cell ('tgt', 'LS/lp'): n 20, rho 0.28, gamma 0.207, gamma*min 0.769, best c 0.21
+cell ('tgt', 'PORT30/dual30'): n 20, rho 0.35, gamma 0.082, gamma*min 0.224, best c 0.28
+cell ('tgt', 'PORT30/dual5'): n 20, rho 0.43, gamma 0.095, gamma*min 0.222, best c 0.27
+cell ('tgt', 'PORT30/lp'): n 20, rho 1.00, gamma 0.233, gamma*min 0.228, best c 0.47
+all 225 pairs: Spearman rho 0.853, gamma 0.647
+different-type 210 pairs: Spearman rho 0.835, gamma 0.596
+X1 difference +0.240, 95% bootstrap [+0.220, +0.305] -> HELD
+X2 within x1.5: 48 pairs, median 0.010; beyond x3: 94 pairs, median 0.305 -> HELD
+X3 c vs rho over 30 cells: 0.971 -> HELD
+[row] pairs 210 (different-type), rho 0.09-3.71, gamma*min 0.21-0.77
+[descr] gamma within x1.25 but rho > x2 apart: 9 pairs, median regret 0.110; rho within x1.25 but gamma > x2 apart: 6 pairs, median regret 0.008

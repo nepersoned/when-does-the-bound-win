@@ -1,0 +1,17 @@
+cell ('cal', 'T0.5/wlp'): n 20, rho 0.19, gamma 0.048, gamma*min 0.212, H-ratio 4.70, best c 0.21
+cell ('cal', 'T0.5/wlp2'): n 20, rho 0.19, gamma 0.048, gamma*min 0.212, H-ratio 4.70, best c 0.16
+cell ('cal', 'T3/wlp'): n 20, rho 0.26, gamma 0.207, gamma*min 0.962, H-ratio 1.77, best c 0.20
+cell ('cal', 'T3/wlp2'): n 20, rho 0.26, gamma 0.207, gamma*min 0.979, H-ratio 1.78, best c 0.21
+cell ('tgt', 'T0.5/wlp'): n 20, rho 0.13, gamma 0.049, gamma*min 0.518, H-ratio 4.53, best c 0.05
+cell ('tgt', 'T0.5/wlp2'): n 20, rho 0.13, gamma 0.049, gamma*min 0.516, H-ratio 4.53, best c 0.05
+cell ('tgt', 'T3/wlp'): n 20, rho 0.26, gamma 0.215, gamma*min 0.870, H-ratio 1.40, best c 0.20
+cell ('tgt', 'T3/wlp2'): n 20, rho 0.27, gamma 0.215, gamma*min 0.862, H-ratio 1.40, best c 0.20
+W1 max cell rho 0.27 -> FAILED
+W2 rho 0.881 vs gamma -0.196; difference +1.08 [-0.40, +1.04] -> FAILED
+[row] pairs 16, rho 0.13-0.27, gamma*min 0.21-0.98, near 0.016 (12), far nan (0), c vs rho 0.58
+          cell  guide  pick  oracle_c    E5 v_guide plain_guide
+ CFLw T0.5/wlp  0.025 0.049     0.018 0.124  better      better
+CFLw T0.5/wlp2  0.026 0.049     0.018 0.120  better      better
+   CFLw T3/wlp  0.045 0.215     0.031 0.425 indist.      better
+  CFLw T3/wlp2  0.050 0.214     0.031 0.421  better      better
+W3 split-half n 154: Spearman 0.674 -> FAILED

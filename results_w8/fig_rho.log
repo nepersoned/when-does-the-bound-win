@@ -1,0 +1,4 @@
+GAP (HiGHS) 461 0.842 0.048
+CFL (HiGHS) 199 0.772 0.005
+MIPLIB (HiGHS) 245 0.966 0.014
+MIPLIB task-bound pairs total 309

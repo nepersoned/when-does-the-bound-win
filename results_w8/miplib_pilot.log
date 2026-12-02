@@ -1,0 +1,111 @@
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+Running HiGHS 1.16.0 (git hash: f3f113d): Copyright (c) 2026 under MIT licence terms
+Includes third-party software components, see THIRD_PARTY_NOTICES.md for full details
+{'name': 'markshare_4_0', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.0, 'sense': 1.0, 'val': 12.0, 'dual': 0.0, 'lp': 0.0, 'opt': 1.0}
+{'name': 'gen-ip054', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.01, 'sense': 1.0, 'val': 6903.493301943, 'dual': 6768.370737451678, 'lp': 6765.209042727743, 'opt': 6840.96564179}
+{'name': 'enlight_hard', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.01, 'sense': 1.0, 'val': 36.999999999999986, 'dual': 24.0, 'lp': 0.0, 'opt': 37.0}
+{'name': 'pk1', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.0, 'sense': 1.0, 'val': 17.9999999999983, 'dual': 0.0, 'lp': 0.0, 'opt': 11.0}
+{'name': 'gen-ip002', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.01, 'sense': 1.0, 'val': -4733.9380996, 'dual': -4838.024563071153, 'lp': -4840.541961300889, 'opt': -4783.733392}
+{'name': 'timtab1', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.06, 'sense': 1.0, 'val': 958117.99999989, 'dual': 612874.9347141285, 'lp': 28693.999999999996, 'opt': 764771.99999978}
+{'name': 'sp150x300d', 'seed': 0, 'relax': False, 'status': 'Optimal', 'sec': 0.22, 'sense': 1.0, 'val': 69.00000000000001, 'dual': 69.0, 'lp': 4.8911118399475235, 'opt': 69.0}
+{'name': 'neos-3046615-murg', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.01, 'sense': 1.0, 'val': 1653.0, 'dual': 1530.0, 'lp': 192.0, 'opt': 1600.0}
+{'name': 'mas76', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.01, 'sense': 1.0, 'val': 40005.05414200007, 'dual': 39077.86039849256, 'lp': 38893.90364052266, 'opt': 40005.05398999999}
+{'name': 'neos-3754480-nidda', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.01, 'sense': 1.0, 'val': 15157.87605272463, 'dual': -1081752.2783017396, 'lp': -1216923.2701043931, 'opt': 12941.73838561778}
+{'name': 'mas74', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.03, 'sense': 1.0, 'val': 12715.89237910006, 'dual': 10615.688701697465, 'lp': 10482.795280331198, 'opt': 11801.18572}
+{'name': 'neos-2657525-crna', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.06, 'sense': 1.0, 'val': None, 'dual': 0.0, 'lp': 0.0, 'opt': 1.810748}
+{'name': 'glass4', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.01, 'sense': 1.0, 'val': 2925025374.999512, 'dual': 800004288.6816233, 'lp': 800002400.0, 'opt': 1200012599.972384}
+{'name': 'neos5', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.03, 'sense': 1.0, 'val': 14.999999999999998, 'dual': 13.395692407197524, 'lp': 13.000000000000002, 'opt': 15.0}
+{'name': 'exp-1-500-5-5', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.06, 'sense': 1.0, 'val': 213649.0, 'dual': 64745.84477251097, 'lp': 28427.04840455215, 'opt': 65887.0}
+{'name': 'supportcase26', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.02, 'sense': 1.0, 'val': 2150.4230982080235, 'dual': 1411.410369948265, 'lp': 1288.1021611356973, 'opt': 1745.123813}
+{'name': 'graphdraw-domain', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.01, 'sense': 1.0, 'val': 24489.0, 'dual': 13016.000000000004, 'lp': 12672.0, 'opt': 19685.99997550038}
+{'name': 'tr12-30', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.04, 'sense': 1.0, 'val': 131463.0, 'dual': 130266.6555361922, 'lp': 14210.42652103263, 'opt': 130595.9999999999}
+{'name': '50v-10', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.11, 'sense': 1.0, 'val': 7482.059980273247, 'dual': 3199.617581664468, 'lp': 2879.065686853671, 'opt': 3311.1799841}
+{'name': 'mad', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.01, 'sense': 1.0, 'val': 0.5379999999999998, 'dual': 0.0, 'lp': 0.0, 'opt': 0.0268}
+{'name': 'neos-911970', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.04, 'sense': 1.0, 'val': 61.61, 'dual': 52.12384782582713, 'lp': 23.259999999999998, 'opt': 54.76}
+{'name': 'ic97_potential', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.03, 'sense': 1.0, 'val': None, 'dual': 3880.639498432602, 'lp': 3868.0, 'opt': 3941.99993090225}
+{'name': 'assign1-5-8', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.03, 'sense': 1.0, 'val': 214.0, 'dual': 194.0, 'lp': 183.36255497382186, 'opt': 211.999999999998}
+{'name': 'neos-3381206-awhea', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.04, 'sense': 1.0, 'val': 463.0, 'dual': 451.0, 'lp': 415.24, 'opt': 453.0}
+{'name': 'binkar10_1', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.18, 'sense': 1.0, 'val': 6841.800026, 'dual': 6700.833021615054, 'lp': 6637.188026943752, 'opt': 6742.1998835}
+{'name': 'p200x1188c', 'seed': 0, 'relax': False, 'status': 'Optimal', 'sec': 4.53, 'sense': 1.0, 'val': 15078.0, 'dual': 15078.0, 'lp': 5678.607088607595, 'opt': 15078.0}
+{'name': 'gmu-35-40', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.03, 'sense': 1.0, 'val': -2404437.927799997, 'dual': -2406911.012961632, 'lp': -2406943.556342883, 'opt': -2406733.3688}
+{'name': 'beasleyC3', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.03, 'sense': 1.0, 'val': 796.9999999999997, 'dual': 729.0, 'lp': 40.426829268292686, 'opt': 753.9999999999128}
+{'name': 'neos-3627168-kasai', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.03, 'sense': 1.0, 'val': None, 'dual': 966503.9317726044, 'lp': 945808.0955555551, 'opt': 988585.6199999998}
+{'name': 'neos17', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.04, 'sense': 1.0, 'val': 0.15928592407592407, 'dual': 0.13562835851523028, 'lp': 0.000681498501498502, 'opt': 0.1500025774}
+{'name': 'pg', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.61, 'sense': 1.0, 'val': 6921.0, 'dual': -8988.750464176945, 'lp': -11824.657381559264, 'opt': -8674.34260712}
+{'name': 'csched008', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.14, 'sense': 1.0, 'val': None, 'dual': 171.0, 'lp': 171.0, 'opt': 173.0}
+{'name': 'mc11', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.03, 'sense': 1.0, 'val': 13509.0, 'dual': 11090.0, 'lp': 608.8443396226415, 'opt': 11688.99999999966}
+{'name': 'neos-4338804-snowy', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.03, 'sense': 1.0, 'val': 2272.0, 'dual': 1447.0, 'lp': 1447.0, 'opt': 1471.0}
+{'name': 'lotsize', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.21, 'sense': 1.0, 'val': None, 'dual': 982938.4381146879, 'lp': 348385.34655072977, 'opt': 1480195.0}
+{'name': 'csched007', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.1, 'sense': 1.0, 'val': None, 'dual': 299.0, 'lp': 269.25158730158705, 'opt': 350.9999999999955}
+{'name': 'pg5_34', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.15, 'sense': 1.0, 'val': -14262.616902377118, 'dual': -14366.72944794899, 'lp': -16646.5860173796, 'opt': -14339.35345}
+{'name': 'neos-4954672-berkel', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.04, 'sense': 1.0, 'val': 3780241.321669008, 'dual': 2003217.567976639, 'lp': 1150229.1752941175, 'opt': 2612710.0}
+{'name': 'gmu-35-50', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.03, 'sense': 1.0, 'val': -2604098.1685, 'dual': -2608070.30666922, 'lp': -2608070.315743009, 'opt': -2607958.33}
+{'name': 'mik-250-20-75-4', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.03, 'sense': 1.0, 'val': -52301.0000000001, 'dual': -53426.7955440492, 'lp': -61651.227097533185, 'opt': -52301.0}
+{'name': 'n5-3', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.07, 'sense': 1.0, 'val': 12025.0, 'dual': 7597.975556745343, 'lp': 2883.823529411765, 'opt': 8104.999999993999}
+{'name': 'mcsched', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.19, 'sense': 1.0, 'val': 470387.0, 'dual': 193795.0, 'lp': 193774.75370662293, 'opt': 211913.0}
+{'name': 'uct-subprob', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.04, 'sense': 1.0, 'val': 364.0, 'dual': 257.0, 'lp': 242.0, 'opt': 314.0}
+{'name': 'ran14x18-disj-8', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.01, 'sense': 1.0, 'val': 9763.612193655017, 'dual': 3469.990290151975, 'lp': 3444.421066389561, 'opt': 3712.0}
+{'name': 'b1c1s1', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.02, 'sense': 1.0, 'val': 74110.52, 'dual': 14887.416396064822, 'lp': 2866.85625, 'opt': 24544.25}
+{'name': 'rococoC10-001000', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.09, 'sense': 1.0, 'val': 22390.0, 'dual': 10183.0, 'lp': 7515.271029411763, 'opt': 11460.0}
+{'name': 'cost266-UUE', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.59, 'sense': 1.0, 'val': 37323719.92, 'dual': 21705819.655764125, 'lp': 20161515.663928572, 'opt': 25148940.55999998}
+{'name': 'milo-v12-6-r2-40-1', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.17, 'sense': 1.0, 'val': None, 'dual': 301890.85936179425, 'lp': 205532.32226509083, 'opt': 326481.14282799}
+{'name': 'rococoB10-011000', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.03, 'sense': 1.0, 'val': 31500.0, 'dual': 11183.0, 'lp': 8350.199468479119, 'opt': 19449.0}
+{'name': 'fhnw-binpack4-48', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.29, 'sense': 1.0, 'val': None, 'dual': 0.0, 'lp': 0.0, 'opt': 0.0}
+{'name': 'reblock115', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 10.19, 'sense': 1.0, 'val': 0.0, 'dual': -38835012.468174286, 'lp': -39365983.33734706, 'opt': -36800603.2332}
+{'name': 'neos-3024952-loue', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.59, 'sense': 1.0, 'val': None, 'dual': 24093.0, 'lp': 22882.0, 'opt': 26756.0}
+{'name': 'cvs16r128-89', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.08, 'sense': 1.0, 'val': -87.0, 'dual': -2048.0, 'lp': -127.99999999999942, 'opt': -97.0}
+{'name': 'nu25-pr12', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.04, 'sense': 1.0, 'val': 55645.0, 'dual': 53770.0, 'lp': 52757.5, 'opt': 53904.99999999999}
+{'name': 'app1-1', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.06, 'sense': 1.0, 'val': 0.0, 'dual': -4.0, 'lp': -22.824355359110097, 'opt': -3.0}
+{'name': 'graph20-20-1rand', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.21, 'sense': 1.0, 'val': -8.0, 'dual': -37.0, 'lp': -37.0, 'opt': -9.0}
+{'name': 'neos-5107597-kakapo', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.05, 'sense': 1.0, 'val': None, 'dual': 0.0, 'lp': 0.0, 'opt': 3644.99999999952}
+{'name': 'fastxgemm-n2r6s0t2', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.28, 'sense': 1.0, 'val': 1127.0, 'dual': 27.000000000000018, 'lp': 27.000000000000007, 'opt': 230.0}
+{'name': 'neos-4738912-atrato', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.33, 'sense': 1.0, 'val': 939272444.11555, 'dual': 276584775.074213, 'lp': 65143485.99418826, 'opt': 283627956.595}
+{'name': 'bnatt400', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.02, 'sense': 1.0, 'val': None, 'dual': 0.0, 'lp': 0.0, 'opt': 1.0}
+{'name': 'rmatr100-p10', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.13, 'sense': 1.0, 'val': 467.0, 'dual': 363.13022698288, 'lp': 360.59330751695813, 'opt': 423.0}
+{'name': 'neos-4387871-tavua', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.19, 'sense': 1.0, 'val': None, 'dual': 19.36867, 'lp': 10.14384539475923, 'opt': 33.384729927}
+{'name': 'icir97_tension', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 6.0, 'sense': 1.0, 'val': None, 'dual': 6351.719318271898, 'lp': 6302.0, 'opt': 6375.0}
+{'name': 'sct2', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.04, 'sense': 1.0, 'val': -188.23424146498851, 'dual': -231.06356706666648, 'lp': -231.11696381946663, 'opt': -230.9891623}
+{'name': 'bppc4-08', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.06, 'sense': 1.0, 'val': 59.0, 'dual': 52.0, 'lp': 51.59, 'opt': 53.0}
+{'name': 'neos-3083819-nubu', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.03, 'sense': 1.0, 'val': 6319265.999999984, 'dual': 6301349.0, 'lp': 6290575.552807327, 'opt': 6307996.0}
+{'name': 'neos-1582420', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.06, 'sense': 1.0, 'val': 183.0, 'dual': 89.0, 'lp': 87.57611839584949, 'opt': 90.99999999999996}
+{'name': 'rocI-4-11', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.03, 'sense': 1.0, 'val': None, 'dual': -11070491.0, 'lp': -11111086.671771595, 'opt': -6020203.0}
+{'name': 'supportcase18', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.03, 'sense': 1.0, 'val': 51.0, 'dual': 48.0, 'lp': 47.18666666666667, 'opt': 48.0}
+{'name': 'peg-solitaire-a3', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.31, 'sense': 1.0, 'val': None, 'dual': 1.0000000000011169, 'lp': 0.9999999999999964, 'opt': 1.0}
+{'name': 'roll3000', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.03, 'sense': 1.0, 'val': None, 'dual': 12352.244963277579, 'lp': 11097.127676855107, 'opt': 12889.999992}
+{'name': 'h80x6320d', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.31, 'sense': 1.0, 'val': 16951.930266, 'dual': 6142.183947487341, 'lp': 5325.160104434896, 'opt': 6382.099048245999}
+{'name': 'traininstance6', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.02, 'sense': 1.0, 'val': None, 'dual': None, 'lp': 0.0, 'opt': 28290.0}
+{'name': 'seymour1', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.01, 'sense': 1.0, 'val': 426.0, 'dual': 405.55448330088007, 'lp': 403.846474125193, 'opt': 410.76370139}
+{'name': 'swath3', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.27, 'sense': 1.0, 'val': 567.97582345, 'dual': 344.9752691, 'lp': 334.4968581000001, 'opt': 397.76134365}
+{'name': 'swath1', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.37, 'sense': 1.0, 'val': None, 'dual': 338.97085520000036, 'lp': 334.4968581000001, 'opt': 379.07129575}
+{'name': 'seymour', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.1, 'sense': 1.0, 'val': 425.0, 'dual': 408.0, 'lp': 403.846474125193, 'opt': 423.0}
+{'name': 'drayage-100-23', 'seed': 0, 'relax': False, 'status': 'Optimal', 'sec': 2.67, 'sense': 1.0, 'val': 103333.87407302855, 'dual': 103333.87407302855, 'lp': 11714.141979217544, 'opt': 103333.87407}
+{'name': 'drayage-25-23', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.05, 'sense': 1.0, 'val': 102514.78992462157, 'dual': 100121.99054718028, 'lp': 11714.141979217544, 'opt': 101282.647018}
+{'name': 'traininstance2', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.12, 'sense': 1.0, 'val': None, 'dual': 0.0, 'lp': 0.0, 'opt': 71820.0}
+{'name': 'qap10', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.01, 'sense': 1.0, 'val': 482.0, 'dual': 0.0, 'lp': 332.5662276536613, 'opt': 339.9999999983871}
+{'name': 'neos-1456979', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 10.02, 'sense': 1.0, 'val': None, 'dual': 155.0, 'lp': 154.0, 'opt': 176.0}
+{'name': 'neos-3004026-krka', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.04, 'sense': 1.0, 'val': None, 'dual': 0.0, 'lp': 0.0, 'opt': 0.0}
+{'name': 'eil33-2', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.02, 'sense': 1.0, 'val': None, 'dual': None, 'lp': 811.2789961228071, 'opt': 934.007915999999}
+{'name': 'CMS750_4', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.25, 'sense': 1.0, 'val': 356.0, 'dual': 250.0, 'lp': 250.0, 'opt': 252.0}
+{'name': 'air05', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.24, 'sense': 1.0, 'val': 48056.0, 'dual': 25927.0, 'lp': 25877.609267851414, 'opt': 26374.0}
+{'name': 'piperout-08', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.73, 'sense': 1.0, 'val': None, 'dual': None, 'lp': 99128.92447129908, 'opt': 125054.9999999999}
+{'name': 'dws008-01', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.43, 'sense': 1.0, 'val': None, 'dual': None, 'lp': 584.4999999999998, 'opt': 37412.60458794508}
+{'name': 'piperout-27', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.59, 'sense': 1.0, 'val': None, 'dual': None, 'lp': 6970.0, 'opt': 8123.999999999973}
+{'name': 'comp21-2idx', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.07, 'sense': 1.0, 'val': 278.0, 'dual': 0.0, 'lp': 0.0, 'opt': 74.0}
+{'name': 'neos-1171737', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.09, 'sense': 1.0, 'val': -189.0, 'dual': -194.99999999999994, 'lp': -195.00000000000026, 'opt': -195.0}
+{'name': 'glass-sc', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.02, 'sense': 1.0, 'val': 23.0, 'dual': 15.0, 'lp': 14.0802958565341, 'opt': 23.0}
+{'name': 'neos-3656078-kumeu', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.39, 'sense': 1.0, 'val': None, 'dual': None, 'lp': -18774.7, 'opt': -13172.2}
+{'name': 'decomp2', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.1, 'sense': 1.0, 'val': -135.0, 'dual': -160.0, 'lp': -160.0, 'opt': -160.0}
+{'name': 'net12', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.05, 'sense': 1.0, 'val': None, 'dual': None, 'lp': 17.24947916666667, 'opt': 214.0}
+{'name': 'istanbul-no-cutoff', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.13, 'sense': 1.0, 'val': None, 'dual': 3.97320000000002, 'lp': 51.11, 'opt': 204.08170701}
+{'name': 'cod105', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.4, 'sense': 1.0, 'val': None, 'dual': None, 'lp': -18.285714285714043, 'opt': -12.0}
+{'name': 'dano3_3', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.05, 'sense': 1.0, 'val': None, 'dual': 288.5, 'lp': 576.2316202745665, 'opt': 576.34463303}
+{'name': 'dano3_5', 'seed': 0, 'relax': False, 'status': 'Time limit reached', 'sec': 5.07, 'sense': 1.0, 'val': None, 'dual': 288.5, 'lp': 576.2316202745665, 'opt': 576.9249159565619}

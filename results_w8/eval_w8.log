@@ -1,0 +1,30 @@
+W8 instances: 61
+ k               what                                                                                                                              value
+ 1          signal S1                                                                                              flags 41, precision 0.85, recall 0.73
+ 1          signal S2                                                                                              flags 59, precision 0.81, recall 1.00
+ 1                inc median err 14.66 (bound 0.00); mean gain -14.22 [-15.88,-12.52]; median gain -14.41 [-16.66,-12.43]; better on 0.03, worse on 0.97
+ 1             blendc        median err 7.64 (bound 0.00); mean gain -7.07 [-8.17,-5.87]; median gain -7.64 [-8.62,-5.73]; better on 0.07, worse on 0.93
+ 1             S1rule        median err 0.00 (bound 0.00); mean gain -2.22 [-3.49,-0.99]; median gain +0.00 [+0.00,+0.00]; better on 0.05, worse on 0.28
+ 1             S2rule        median err 0.00 (bound 0.00); mean gain +0.27 [+0.00,+0.74]; median gain +0.00 [+0.00,+0.00]; better on 0.03, worse on 0.00
+ 1 exact=False (n=13)                                                                                bound 0.91, inc 12.57, blend 4.88, S1 3.08, S2 0.91
+ 1  exact=True (n=48)                                                                                bound 0.00, inc 15.97, blend 8.46, S1 0.00, S2 0.00
+ 1        c (from W7)                                                                           0.53; solver gap 13.74, true gap 12.79, exact share 0.79
+ 5          signal S1                                                                                              flags 41, precision 0.85, recall 0.73
+ 5          signal S2                                                                                              flags 59, precision 0.81, recall 1.00
+ 5                inc median err 14.43 (bound 0.00); mean gain -13.97 [-15.66,-12.22]; median gain -14.41 [-16.66,-11.78]; better on 0.03, worse on 0.97
+ 5             blendc        median err 7.20 (bound 0.00); mean gain -6.53 [-7.52,-5.46]; median gain -7.20 [-8.27,-5.31]; better on 0.08, worse on 0.92
+ 5             S1rule        median err 0.00 (bound 0.00); mean gain -1.98 [-3.13,-0.89]; median gain +0.00 [+0.00,+0.00]; better on 0.07, worse on 0.26
+ 5             S2rule        median err 0.00 (bound 0.00); mean gain +0.24 [+0.00,+0.70]; median gain +0.00 [+0.00,+0.00]; better on 0.03, worse on 0.00
+ 5 exact=False (n=13)                                                                                bound 0.91, inc 11.24, blend 4.24, S1 3.08, S2 0.91
+ 5  exact=True (n=48)                                                                                bound 0.00, inc 15.97, blend 7.98, S1 0.00, S2 0.00
+ 5        c (from W7)                                                                            0.5; solver gap 13.74, true gap 12.61, exact share 0.79
+10          signal S1                                                                                              flags 41, precision 0.85, recall 0.73
+10          signal S2                                                                                              flags 59, precision 0.81, recall 1.00
+10                inc median err 14.43 (bound 0.00); mean gain -13.94 [-15.62,-12.24]; median gain -14.41 [-16.66,-11.78]; better on 0.03, worse on 0.97
+10             blendc        median err 7.35 (bound 0.00); mean gain -6.66 [-7.67,-5.57]; median gain -7.35 [-8.43,-5.41]; better on 0.08, worse on 0.92
+10             S1rule        median err 0.00 (bound 0.00); mean gain -2.02 [-3.22,-0.94]; median gain +0.00 [+0.00,+0.00]; better on 0.07, worse on 0.26
+10             S2rule        median err 0.00 (bound 0.00); mean gain +0.25 [+0.00,+0.67]; median gain +0.00 [+0.00,+0.00]; better on 0.03, worse on 0.00
+10 exact=False (n=13)                                                                                bound 0.91, inc 11.24, blend 4.34, S1 3.08, S2 0.91
+10  exact=True (n=48)                                                                                bound 0.00, inc 15.97, blend 8.14, S1 0.00, S2 0.00
+10        c (from W7)                                                                           0.51; solver gap 13.74, true gap 12.61, exact share 0.79
+ name  exact    S1    S2  bound   inc  blendc  S1rule  S2rule  solver_gap  true_gap

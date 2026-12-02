@@ -1,0 +1,27 @@
+=== W9: CP-SAT incumbents as runs, one-machine bound, 32 hard JSP
+k=5: tasks with H>0 32 of 32; median H 10.68% of L; median gamma 0.610; gamma*_min 0.986
+  bound              median err 0.610  | gain vs bound: median paired +0.000 [+0.000,+0.000]
+  min                median err 0.986  | gain vs bound: median paired -0.310 [-0.843,+0.164]
+  E5                 median err 0.396  | gain vs bound: median paired +0.320 [-0.355,+0.979]
+  E8                 median err 0.883  | gain vs bound: median paired -0.276 [-0.777,+0.176]
+  transfer c=0.09    median err 0.473  | gain vs bound: median paired +0.138 [+0.040,+0.169]
+  LOO (c~0.24)       median err 0.253  | gain vs bound: median paired +0.375 [+0.025,+0.450]
+  LOO vs E5: median paired +0.055 [-0.521,+0.336]
+  LOO vs E8: median paired +0.570 [+0.323,+0.717]
+  20% splits: c 0.34, blend 0.427, bound 0.610, E5 0.396, median paired gain +0.225, middle 95% of splits [-0.108  0.567]
+k=10: tasks with H>0 32 of 32; median H 10.68% of L; median gamma 0.610; gamma*_min 0.984
+  bound              median err 0.610  | gain vs bound: median paired +0.000 [+0.000,+0.000]
+  min                median err 0.984  | gain vs bound: median paired -0.290 [-0.835,+0.176]
+  E5                 median err 0.389  | gain vs bound: median paired +0.333 [-0.355,+0.982]
+  E8                 median err 0.853  | gain vs bound: median paired -0.285 [-0.690,+0.157]
+  transfer c=0.09    median err 0.474  | gain vs bound: median paired +0.136 [+0.039,+0.164]
+  LOO (c~0.24)       median err 0.256  | gain vs bound: median paired +0.372 [+0.005,+0.438]
+  LOO vs E5: median paired +0.038 [-0.531,+0.336]
+  LOO vs E8: median paired +0.555 [+0.314,+0.716]
+  20% splits: c 0.36, blend 0.423, bound 0.610, E5 0.389, median paired gain +0.280, middle 95% of splits [-0.103  0.617]
+
+=== TSP: 20% splits within the large instances only (calibrate and evaluate on n > 150)
+2-opt 1-tree: n=25  c 0.79, blend 0.205, bound 1.858, E5 0.472, median paired gain +1.649, middle 95% [1.406 1.856]
+2-opt Held-Karp: n=25  c 0.23, blend 0.068, bound 0.196, E5 0.257, median paired gain +0.133, middle 95% [-0.039  0.161]
+ILS 1-tree: n=24  c 0.92, blend 0.345, bound 4.569, E5 1.695, median paired gain +4.499, middle 95% [3.973 5.818]
+ILS Held-Karp: n=24  c 0.47, blend 0.271, bound 0.490, E5 0.229, median paired gain +0.296, middle 95% [-0.098  0.429]
